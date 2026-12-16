@@ -1,0 +1,25 @@
+Delivery Dash v16. Что изменилось
+
+1. Inputs (было 3.5/4)
+- Подключён пакет Input System 1.11.2 (Packages/manifest.json), Player > Active Input Handling = Both.
+- Клавиатура, мышь и геймпад работают через Input System. Геймпад: LS ход, RS камера, A прыжок, LB бег, RB рывок, Y буст, X посылка, R3 камера, Select рестарт, Start пауза.
+- Смена клавиш: меню Controls, клик по действию, нажать новую клавишу. Esc отменяет. Если клавиша занята, действия меняются местами. Кнопка внизу возвращает всё по умолчанию. WASD, стрелки, Esc, Enter нельзя занять.
+- Клавиши сохраняются в PlayerPrefs (DeliveryDash.v7.Bind.*), подписи на HUD и в брифинге берутся из текущих клавиш.
+
+2. Новая механика "Race your best" (призрак)
+- Во время забега путь курьера пишется каждые 0.1 с. При новом рекорде он сохраняется в JSON: persistentDataPath/ghost_<карта>_<сложность>.json.
+- В следующий раз лучший забег идёт рядом голубой полупрозрачной фигурой. Выключается в Settings > Ghost of best run.
+
+3. Тесты
+- Editor/Tests/DDTests.cs: 9 EditMode тестов (NUnit): все правила DDRuleChecks, границы медалей, мягкая посадка, призрак (интерполяция и JSON), загрузка Kenney, подгонка модели, клавиши без повторов, меню-клавиши не занимаются.
+- Запуск: Window > General > Test Runner > EditMode > Run All. Результат 9/9 passed.
+
+4. Структура и стиль кода
+- Документы перенесены из Assets в папку Docs (рядом с Assets), прототип v4 в Docs/prototype_v4.
+- В корне README.md (папки, главные скрипты, лицензии) и .gitignore для Unity.
+- 10 файлов отформатированы в один стиль (отступы, скобки), логика не менялась.
+
+Как поставить патч
+- Закрыть Unity, импортировать DeliveryDash_v16_patch.unitypackage.
+- Отдельно заменить Packages/manifest.json и ProjectSettings/ProjectSettings.asset (в архиве рядом) или вручную: Window > Package Manager > Input System, Edit > Project Settings > Player > Active Input Handling = Both. Unity попросит перезапуск.
+- Старые файлы Assets/DeliveryDash/*.csv/*.txt/README_RU.md можно удалить, они теперь в Docs.

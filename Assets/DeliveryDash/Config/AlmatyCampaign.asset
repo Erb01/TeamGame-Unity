@@ -1,0 +1,110 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 051d1b6707fb5bf3977d527c9c14fcf8, type: 3}
+  m_Name: AlmatyCampaign
+  m_EditorClassIdentifier: ''
+  difficulties:
+  - name: Easy
+    checkpoints: 1
+    obstacleSpeed: 0.85
+    damageMultiplier: 0.8
+  - name: Normal
+    checkpoints: 1
+    obstacleSpeed: 1.15
+    damageMultiplier: 1.1
+  - name: Hard
+    checkpoints: 1
+    obstacleSpeed: 1.4
+    damageMultiplier: 1.25
+  maps:
+  - id: city_rooftops
+    title: City Rooftops
+    district: Arbat / Almaly
+    sceneName: CityRooftops
+    description: Rooftop delivery above Arbat. Learn movement on broad terraces.
+    targets:
+    - gold: 85
+      silver: 115
+      bronze: 170
+      deadline: 220
+    - gold: 75
+      silver: 105
+      bronze: 150
+      deadline: 195
+    - gold: 68
+      silver: 94
+      bronze: 130
+      deadline: 170
+    fallY: 4
+  - id: industrial_express
+    title: Industrial Express
+    district: Alatau industrial district
+    sceneName: IndustrialExpress
+    description: Warehouses, conveyor belts and timed loading machinery.
+    targets:
+    - gold: 95
+      silver: 130
+      bronze: 180
+      deadline: 235
+    - gold: 85
+      silver: 115
+      bronze: 160
+      deadline: 210
+    - gold: 76
+      silver: 102
+      bronze: 140
+      deadline: 180
+    fallY: 1
+  - id: skyline_rush
+    title: Skyline Rush
+    district: Esentai / Bostandyk
+    sceneName: SkylineRush
+    description: High-rise construction, wind and suspended walkways.
+    targets:
+    - gold: 100
+      silver: 140
+      bronze: 190
+      deadline: 245
+    - gold: 90
+      silver: 125
+      bronze: 170
+      deadline: 220
+    - gold: 80
+      silver: 112
+      bronze: 150
+      deadline: 195
+    fallY: 17
+  - id: night_delivery
+    title: Night Delivery
+    district: Dostyk / Kok-Tobe skyline
+    sceneName: NightDelivery
+    description: A final neon delivery combining every courier skill.
+    targets:
+    - gold: 115
+      silver: 155
+      bronze: 210
+      deadline: 275
+    - gold: 100
+      silver: 140
+      bronze: 185
+      deadline: 240
+    - gold: 90
+      silver: 125
+      bronze: 165
+      deadline: 215
+    fallY: 7
+  menuScene: DeliveryDashMenu
+  maxDashCharges: 2
+  maxBoostCharges: 1
+  maxSafeCharges: 1
+  damageProtection: 1.1
+  startCountdown: 3

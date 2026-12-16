@@ -1,0 +1,9873 @@
+{
+"routes": [
+{
+"id": "market",
+"title": "Market Sprint",
+"description": "Street run past the cafe, bus stop and road works. Cross three streets with traffic.",
+"limit": 75,
+"gold": 36,
+"silver": 52,
+"spawn": [
+11,
+0.15,
+-10
+],
+"pickup": [
+11.5,
+0.15,
+-4
+],
+"delivery": [
+15.2,
+0.15,
+250
+],
+"doorYaw": -90,
+"checkpoints": [
+{
+"center": [
+12,
+6,
+80
+],
+"size": [
+48,
+18,
+10
+],
+"street": [
+11,
+0.15,
+82
+],
+"roof": [
+25,
+7.6,
+82
+]
+},
+{
+"center": [
+12,
+6,
+160
+],
+"size": [
+48,
+18,
+10
+],
+"street": [
+11,
+0.15,
+162
+],
+"roof": [
+25,
+7.0,
+162
+]
+},
+{
+"center": [
+12,
+6,
+240
+],
+"size": [
+48,
+18,
+10
+],
+"street": [
+11,
+0.15,
+243
+],
+"roof": [
+25,
+9.0,
+243
+]
+}
+]
+},
+{
+"id": "rooftop",
+"title": "Rooftop Express",
+"description": "Penthouse delivery 9 m up. Skywalk, crane plates and the construction frames.",
+"limit": 90,
+"gold": 44,
+"silver": 62,
+"spawn": [
+11,
+0.15,
+-10
+],
+"pickup": [
+11.5,
+0.15,
+-4
+],
+"delivery": [
+24.2,
+9.0,
+248
+],
+"doorYaw": -90,
+"checkpoints": [
+{
+"center": [
+12,
+6,
+80
+],
+"size": [
+48,
+18,
+10
+],
+"street": [
+11,
+0.15,
+82
+],
+"roof": [
+24.6,
+7.6,
+82
+]
+},
+{
+"center": [
+12,
+6,
+160
+],
+"size": [
+48,
+18,
+10
+],
+"street": [
+11,
+0.15,
+162
+],
+"roof": [
+26,
+7.0,
+164
+]
+},
+{
+"center": [
+12,
+6,
+240
+],
+"size": [
+48,
+18,
+10
+],
+"street": [
+11,
+0.15,
+243
+],
+"roof": [
+24,
+9.0,
+242
+]
+}
+]
+},
+{
+"id": "construction",
+"title": "Construction Rush",
+"description": "Into the building site: scaffolding, the lift, the I-beam and the office container.",
+"limit": 100,
+"gold": 46,
+"silver": 66,
+"spawn": [
+11,
+0.15,
+-10
+],
+"pickup": [
+11.5,
+0.15,
+-4
+],
+"delivery": [
+25.7,
+7.0,
+214
+],
+"doorYaw": -90,
+"checkpoints": [
+{
+"center": [
+12,
+6,
+80
+],
+"size": [
+48,
+18,
+10
+],
+"street": [
+11,
+0.15,
+82
+],
+"roof": [
+24.6,
+7.6,
+82
+]
+},
+{
+"center": [
+12,
+6,
+160
+],
+"size": [
+48,
+18,
+10
+],
+"street": [
+11,
+0.15,
+162
+],
+"roof": [
+26,
+7.0,
+164
+]
+},
+{
+"center": [
+24,
+6,
+196
+],
+"size": [
+30,
+18,
+6
+],
+"street": [
+21,
+0.2,
+196
+],
+"roof": [
+26,
+7.0,
+196
+]
+}
+]
+}
+],
+"nodes": [
+{
+"name": "Ground",
+"kind": "box",
+"pos": [
+10.0,
+-0.31,
+135.0
+],
+"size": [
+300.0,
+0.58,
+450.0
+],
+"mat": "grass",
+"col": "box",
+"route": -1
+},
+{
+"name": "Avenue",
+"kind": "box",
+"pos": [
+0.0,
+-0.25,
+135.0
+],
+"size": [
+16.0,
+0.5,
+450.0
+],
+"mat": "road4",
+"col": "box",
+"route": -1
+},
+{
+"name": "Cross street W",
+"kind": "box",
+"pos": [
+-74.0,
+-0.245,
+70.0
+],
+"size": [
+132.0,
+0.49,
+12.0
+],
+"mat": "road4",
+"col": "box",
+"uvswap": 1,
+"uv": [
+12,
+6
+],
+"route": -1
+},
+{
+"name": "Cross street E",
+"kind": "box",
+"pos": [
+84.0,
+-0.245,
+70.0
+],
+"size": [
+152.0,
+0.49,
+12.0
+],
+"mat": "road4",
+"col": "box",
+"uvswap": 1,
+"uv": [
+12,
+6
+],
+"route": -1
+},
+{
+"name": "Zebra avenue",
+"kind": "box",
+"pos": [
+0.0,
+0.001,
+62.0
+],
+"size": [
+16.0,
+0.022,
+4.0
+],
+"mat": "zebra",
+"col": "none",
+"route": -1
+},
+{
+"name": "Zebra avenue",
+"kind": "box",
+"pos": [
+0.0,
+0.001,
+78.0
+],
+"size": [
+16.0,
+0.022,
+4.0
+],
+"mat": "zebra",
+"col": "none",
+"route": -1
+},
+{
+"name": "Zebra cross",
+"kind": "box",
+"pos": [
+11.0,
+0.001,
+70.0
+],
+"size": [
+5.0,
+0.022,
+12.0
+],
+"mat": "zebra",
+"col": "none",
+"uvswap": 1,
+"uv": [
+12,
+5
+],
+"route": -1
+},
+{
+"name": "Zebra cross",
+"kind": "box",
+"pos": [
+-11.0,
+0.001,
+70.0
+],
+"size": [
+5.0,
+0.022,
+12.0
+],
+"mat": "zebra",
+"col": "none",
+"uvswap": 1,
+"uv": [
+12,
+5
+],
+"route": -1
+},
+{
+"name": "Cross street W",
+"kind": "box",
+"pos": [
+-74.0,
+-0.245,
+150.0
+],
+"size": [
+132.0,
+0.49,
+12.0
+],
+"mat": "road4",
+"col": "box",
+"uvswap": 1,
+"uv": [
+12,
+6
+],
+"route": -1
+},
+{
+"name": "Cross street E",
+"kind": "box",
+"pos": [
+84.0,
+-0.245,
+150.0
+],
+"size": [
+152.0,
+0.49,
+12.0
+],
+"mat": "road4",
+"col": "box",
+"uvswap": 1,
+"uv": [
+12,
+6
+],
+"route": -1
+},
+{
+"name": "Zebra avenue",
+"kind": "box",
+"pos": [
+0.0,
+0.001,
+142.0
+],
+"size": [
+16.0,
+0.022,
+4.0
+],
+"mat": "zebra",
+"col": "none",
+"route": -1
+},
+{
+"name": "Zebra avenue",
+"kind": "box",
+"pos": [
+0.0,
+0.001,
+158.0
+],
+"size": [
+16.0,
+0.022,
+4.0
+],
+"mat": "zebra",
+"col": "none",
+"route": -1
+},
+{
+"name": "Zebra cross",
+"kind": "box",
+"pos": [
+11.0,
+0.001,
+150.0
+],
+"size": [
+5.0,
+0.022,
+12.0
+],
+"mat": "zebra",
+"col": "none",
+"uvswap": 1,
+"uv": [
+12,
+5
+],
+"route": -1
+},
+{
+"name": "Zebra cross",
+"kind": "box",
+"pos": [
+-11.0,
+0.001,
+150.0
+],
+"size": [
+5.0,
+0.022,
+12.0
+],
+"mat": "zebra",
+"col": "none",
+"uvswap": 1,
+"uv": [
+12,
+5
+],
+"route": -1
+},
+{
+"name": "Cross street W",
+"kind": "box",
+"pos": [
+-74.0,
+-0.245,
+230.0
+],
+"size": [
+132.0,
+0.49,
+12.0
+],
+"mat": "road4",
+"col": "box",
+"uvswap": 1,
+"uv": [
+12,
+6
+],
+"route": -1
+},
+{
+"name": "Cross street E",
+"kind": "box",
+"pos": [
+84.0,
+-0.245,
+230.0
+],
+"size": [
+152.0,
+0.49,
+12.0
+],
+"mat": "road4",
+"col": "box",
+"uvswap": 1,
+"uv": [
+12,
+6
+],
+"route": -1
+},
+{
+"name": "Zebra avenue",
+"kind": "box",
+"pos": [
+0.0,
+0.001,
+222.0
+],
+"size": [
+16.0,
+0.022,
+4.0
+],
+"mat": "zebra",
+"col": "none",
+"route": -1
+},
+{
+"name": "Zebra avenue",
+"kind": "box",
+"pos": [
+0.0,
+0.001,
+238.0
+],
+"size": [
+16.0,
+0.022,
+4.0
+],
+"mat": "zebra",
+"col": "none",
+"route": -1
+},
+{
+"name": "Zebra cross",
+"kind": "box",
+"pos": [
+11.0,
+0.001,
+230.0
+],
+"size": [
+5.0,
+0.022,
+12.0
+],
+"mat": "zebra",
+"col": "none",
+"uvswap": 1,
+"uv": [
+12,
+5
+],
+"route": -1
+},
+{
+"name": "Zebra cross",
+"kind": "box",
+"pos": [
+-11.0,
+0.001,
+230.0
+],
+"size": [
+5.0,
+0.022,
+12.0
+],
+"mat": "zebra",
+"col": "none",
+"uvswap": 1,
+"uv": [
+12,
+5
+],
+"route": -1
+},
+{
+"name": "Sidewalk E",
+"kind": "box",
+"pos": [
+12.0,
+-0.125,
+-13.0
+],
+"size": [
+8.0,
+0.55,
+154.0
+],
+"mat": "paving",
+"col": "box",
+"route": -1
+},
+{
+"name": "Sidewalk W",
+"kind": "box",
+"pos": [
+-12.0,
+-0.125,
+-13.0
+],
+"size": [
+8.0,
+0.55,
+154.0
+],
+"mat": "paving",
+"col": "box",
+"route": -1
+},
+{
+"name": "Yard E",
+"kind": "box",
+"pos": [
+88.0,
+-0.135,
+-13.0
+],
+"size": [
+144.0,
+0.53,
+154.0
+],
+"mat": "paving",
+"col": "box",
+"route": -1
+},
+{
+"name": "Yard W",
+"kind": "box",
+"pos": [
+-78.0,
+-0.135,
+-13.0
+],
+"size": [
+124.0,
+0.53,
+154.0
+],
+"mat": "paving",
+"col": "box",
+"route": -1
+},
+{
+"name": "Kerb",
+"kind": "box",
+"pos": [
+8.1,
+-0.005,
+-13.0
+],
+"size": [
+0.2,
+0.39,
+154.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Kerb",
+"kind": "box",
+"pos": [
+-8.1,
+-0.005,
+-13.0
+],
+"size": [
+0.2,
+0.39,
+154.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Sidewalk E",
+"kind": "box",
+"pos": [
+12.0,
+-0.125,
+110.0
+],
+"size": [
+8.0,
+0.55,
+68.0
+],
+"mat": "paving",
+"col": "box",
+"route": -1
+},
+{
+"name": "Sidewalk W",
+"kind": "box",
+"pos": [
+-12.0,
+-0.125,
+110.0
+],
+"size": [
+8.0,
+0.55,
+68.0
+],
+"mat": "paving",
+"col": "box",
+"route": -1
+},
+{
+"name": "Yard E",
+"kind": "box",
+"pos": [
+88.0,
+-0.135,
+110.0
+],
+"size": [
+144.0,
+0.53,
+68.0
+],
+"mat": "paving",
+"col": "box",
+"route": -1
+},
+{
+"name": "Yard W",
+"kind": "box",
+"pos": [
+-78.0,
+-0.135,
+110.0
+],
+"size": [
+124.0,
+0.53,
+68.0
+],
+"mat": "paving",
+"col": "box",
+"route": -1
+},
+{
+"name": "Kerb",
+"kind": "box",
+"pos": [
+8.1,
+-0.005,
+110.0
+],
+"size": [
+0.2,
+0.39,
+68.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Kerb",
+"kind": "box",
+"pos": [
+-8.1,
+-0.005,
+110.0
+],
+"size": [
+0.2,
+0.39,
+68.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Sidewalk E",
+"kind": "box",
+"pos": [
+12.0,
+-0.125,
+190.0
+],
+"size": [
+8.0,
+0.55,
+68.0
+],
+"mat": "paving",
+"col": "box",
+"route": -1
+},
+{
+"name": "Sidewalk W",
+"kind": "box",
+"pos": [
+-12.0,
+-0.125,
+190.0
+],
+"size": [
+8.0,
+0.55,
+68.0
+],
+"mat": "paving",
+"col": "box",
+"route": -1
+},
+{
+"name": "Yard E",
+"kind": "box",
+"pos": [
+88.0,
+-0.135,
+190.0
+],
+"size": [
+144.0,
+0.53,
+68.0
+],
+"mat": "paving",
+"col": "box",
+"route": -1
+},
+{
+"name": "Yard W",
+"kind": "box",
+"pos": [
+-78.0,
+-0.135,
+190.0
+],
+"size": [
+124.0,
+0.53,
+68.0
+],
+"mat": "paving",
+"col": "box",
+"route": -1
+},
+{
+"name": "Kerb",
+"kind": "box",
+"pos": [
+8.1,
+-0.005,
+190.0
+],
+"size": [
+0.2,
+0.39,
+68.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Kerb",
+"kind": "box",
+"pos": [
+-8.1,
+-0.005,
+190.0
+],
+"size": [
+0.2,
+0.39,
+68.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Sidewalk E",
+"kind": "box",
+"pos": [
+12.0,
+-0.125,
+298.0
+],
+"size": [
+8.0,
+0.55,
+124.0
+],
+"mat": "paving",
+"col": "box",
+"route": -1
+},
+{
+"name": "Sidewalk W",
+"kind": "box",
+"pos": [
+-12.0,
+-0.125,
+298.0
+],
+"size": [
+8.0,
+0.55,
+124.0
+],
+"mat": "paving",
+"col": "box",
+"route": -1
+},
+{
+"name": "Yard E",
+"kind": "box",
+"pos": [
+88.0,
+-0.135,
+298.0
+],
+"size": [
+144.0,
+0.53,
+124.0
+],
+"mat": "paving",
+"col": "box",
+"route": -1
+},
+{
+"name": "Yard W",
+"kind": "box",
+"pos": [
+-78.0,
+-0.135,
+298.0
+],
+"size": [
+124.0,
+0.53,
+124.0
+],
+"mat": "paving",
+"col": "box",
+"route": -1
+},
+{
+"name": "Kerb",
+"kind": "box",
+"pos": [
+8.1,
+-0.005,
+298.0
+],
+"size": [
+0.2,
+0.39,
+124.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Kerb",
+"kind": "box",
+"pos": [
+-8.1,
+-0.005,
+298.0
+],
+"size": [
+0.2,
+0.39,
+124.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Depot pavilion",
+"kind": "box",
+"pos": [
+24.0,
+2.05,
+-4.0
+],
+"size": [
+16.0,
+4.1,
+20.0
+],
+"mat": "facade_white",
+"col": "box",
+"route": -1
+},
+{
+"name": "Depot roof",
+"kind": "box",
+"pos": [
+24.0,
+4.075,
+-4.0
+],
+"size": [
+16.1,
+0.25,
+20.1
+],
+"mat": "roof",
+"col": "box",
+"route": -1
+},
+{
+"name": "Depot shopfront",
+"kind": "box",
+"pos": [
+15.95,
+1.975,
+-4.0
+],
+"size": [
+0.06,
+3.65,
+19.2
+],
+"mat": "shop_market",
+"col": "none",
+"route": -1
+},
+{
+"name": "Depot awning",
+"kind": "box",
+"pos": [
+15.2,
+3.575,
+-4.0
+],
+"size": [
+1.6,
+0.15,
+16.0
+],
+"mat": "awning",
+"col": "box",
+"route": -1
+},
+{
+"name": "AC unit",
+"kind": "box",
+"pos": [
+28.0,
+4.65,
+-10.0
+],
+"size": [
+0.8,
+0.9,
+1.1
+],
+"mat": "ac",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "AC unit",
+"kind": "box",
+"pos": [
+28.0,
+4.65,
+-8.7
+],
+"size": [
+0.8,
+0.9,
+1.1
+],
+"mat": "ac",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "AC unit",
+"kind": "box",
+"pos": [
+28.0,
+4.65,
+-7.4
+],
+"size": [
+0.8,
+0.9,
+1.1
+],
+"mat": "ac",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Crate",
+"kind": "box",
+"pos": [
+24.0,
+4.7,
+5.0
+],
+"size": [
+1.0,
+1.0,
+1.0
+],
+"mat": "wood",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Crate",
+"kind": "box",
+"pos": [
+24.15,
+5.7,
+5.1
+],
+"size": [
+1.0,
+1.0,
+1.0
+],
+"mat": "wood",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Alley crate",
+"kind": "box",
+"pos": [
+17.6,
+0.65,
+7.0
+],
+"size": [
+1.0,
+1.0,
+1.0
+],
+"mat": "wood",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Alley crate stack",
+"kind": "box",
+"pos": [
+19.2,
+1.15,
+7.0
+],
+"size": [
+1.2,
+2.0,
+1.2
+],
+"mat": "wood",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Panel A2",
+"kind": "box",
+"pos": [
+25.0,
+3.075,
+19.0
+],
+"size": [
+18.0,
+6.15,
+22.0
+],
+"mat": "facade_beige",
+"col": "box",
+"route": -1
+},
+{
+"name": "Panel A2 roof",
+"kind": "box",
+"pos": [
+25.0,
+6.275,
+19.0
+],
+"size": [
+18.1,
+0.25,
+22.1
+],
+"mat": "roof",
+"col": "box",
+"route": -1
+},
+{
+"name": "Panel A2 shopfront",
+"kind": "box",
+"pos": [
+15.965,
+1.975,
+19.0
+],
+"size": [
+0.05,
+3.65,
+21.4
+],
+"mat": "shop_cafe",
+"col": "none",
+"route": -1
+},
+{
+"name": "Panel A2 awning",
+"kind": "box",
+"pos": [
+15.3,
+3.675,
+19.0
+],
+"size": [
+1.4,
+0.15,
+20.0
+],
+"mat": "awning",
+"col": "box",
+"route": -1
+},
+{
+"name": "Panel A2 parapet",
+"kind": "box",
+"pos": [
+33.91,
+6.675,
+19.0
+],
+"size": [
+0.18,
+0.55,
+22.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "AC unit",
+"kind": "box",
+"pos": [
+22.0,
+6.85,
+14.0
+],
+"size": [
+1.1,
+0.9,
+0.8
+],
+"mat": "ac",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Vent pipe",
+"kind": "cyl",
+"pos": [
+30.0,
+7.0,
+20.0
+],
+"size": [
+0.6,
+1.2,
+0.6
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Satellite dish",
+"kind": "cyl",
+"pos": [
+31.0,
+7.0,
+27.0
+],
+"size": [
+0.9,
+0.1,
+0.9
+],
+"mat": "white",
+"col": "none",
+"rot": [
+60,
+0,
+0
+],
+"route": -1
+},
+{
+"name": "Stairwell exit",
+"kind": "box",
+"pos": [
+30.0,
+7.7,
+12.0
+],
+"size": [
+3.0,
+2.6,
+3.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Stairwell door",
+"kind": "box",
+"pos": [
+28.48,
+7.45,
+12.0
+],
+"size": [
+0.06,
+2.1,
+1.1
+],
+"mat": "door",
+"col": "none",
+"route": -1
+},
+{
+"name": "Panel A3",
+"kind": "box",
+"pos": [
+25.0,
+3.675,
+47.5
+],
+"size": [
+18.0,
+7.35,
+29.0
+],
+"mat": "facade_white",
+"col": "box",
+"route": -1
+},
+{
+"name": "Panel A3 roof",
+"kind": "box",
+"pos": [
+25.0,
+7.475,
+47.5
+],
+"size": [
+18.1,
+0.25,
+29.1
+],
+"mat": "roof",
+"col": "box",
+"route": -1
+},
+{
+"name": "Panel A3 shopfront",
+"kind": "box",
+"pos": [
+15.965,
+1.975,
+47.5
+],
+"size": [
+0.05,
+3.65,
+28.4
+],
+"mat": "shop_market",
+"col": "none",
+"route": -1
+},
+{
+"name": "Panel A3 awning",
+"kind": "box",
+"pos": [
+15.3,
+3.675,
+47.5
+],
+"size": [
+1.4,
+0.15,
+27.0
+],
+"mat": "awning",
+"col": "box",
+"route": -1
+},
+{
+"name": "Panel A3 parapet",
+"kind": "box",
+"pos": [
+33.91,
+7.875,
+47.5
+],
+"size": [
+0.18,
+0.55,
+29.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "AC unit",
+"kind": "box",
+"pos": [
+21.0,
+8.05,
+38.0
+],
+"size": [
+0.8,
+0.9,
+1.1
+],
+"mat": "ac",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "AC unit",
+"kind": "box",
+"pos": [
+21.0,
+8.05,
+39.3
+],
+"size": [
+0.8,
+0.9,
+1.1
+],
+"mat": "ac",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "AC unit",
+"kind": "box",
+"pos": [
+21.0,
+8.05,
+40.6
+],
+"size": [
+0.8,
+0.9,
+1.1
+],
+"mat": "ac",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Skylight",
+"kind": "box",
+"pos": [
+26.0,
+7.95,
+48.0
+],
+"size": [
+2.0,
+0.7,
+1.4
+],
+"mat": "glass",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Water tank",
+"kind": "cyl",
+"pos": [
+30.0,
+9.2,
+55.0
+],
+"size": [
+2.2,
+2.2,
+2.2
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tank leg",
+"kind": "box",
+"pos": [
+29.3,
+7.85,
+55.0
+],
+"size": [
+0.15,
+0.5,
+1.8
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tank leg",
+"kind": "box",
+"pos": [
+30.7,
+7.85,
+55.0
+],
+"size": [
+0.15,
+0.5,
+1.8
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Antenna mast",
+"kind": "cyl",
+"pos": [
+31.0,
+9.6,
+40.0
+],
+"size": [
+0.08,
+4.0,
+0.08
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Antenna arm",
+"kind": "box",
+"pos": [
+31.0,
+11.0,
+40.0
+],
+"size": [
+1.6,
+0.05,
+0.05
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Skywalk deck",
+"kind": "box",
+"pos": [
+24.6,
+7.525,
+70.0
+],
+"size": [
+2.0,
+0.15,
+17.0
+],
+"mat": "grate",
+"col": "box",
+"route": -1
+},
+{
+"name": "Skywalk rail",
+"kind": "box",
+"pos": [
+23.65,
+8.125,
+70.0
+],
+"size": [
+0.08,
+1.05,
+17.0
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Skywalk rail",
+"kind": "box",
+"pos": [
+25.55,
+8.125,
+70.0
+],
+"size": [
+0.08,
+1.05,
+17.0
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Skywalk hanger",
+"kind": "box",
+"pos": [
+24.6,
+8.1,
+64.0
+],
+"size": [
+2.2,
+0.08,
+0.08
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Skywalk hanger",
+"kind": "box",
+"pos": [
+24.6,
+8.1,
+70.0
+],
+"size": [
+2.2,
+0.08,
+0.08
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Skywalk hanger",
+"kind": "box",
+"pos": [
+24.6,
+8.1,
+76.0
+],
+"size": [
+2.2,
+0.08,
+0.08
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Panel B1",
+"kind": "box",
+"pos": [
+25.0,
+3.675,
+89.0
+],
+"size": [
+18.0,
+7.35,
+22.0
+],
+"mat": "facade_grey",
+"col": "box",
+"route": -1
+},
+{
+"name": "Panel B1 roof",
+"kind": "box",
+"pos": [
+25.0,
+7.475,
+89.0
+],
+"size": [
+18.1,
+0.25,
+22.1
+],
+"mat": "roof",
+"col": "box",
+"route": -1
+},
+{
+"name": "Panel B1 shopfront",
+"kind": "box",
+"pos": [
+15.965,
+1.975,
+89.0
+],
+"size": [
+0.05,
+3.65,
+21.4
+],
+"mat": "shop_cafe",
+"col": "none",
+"route": -1
+},
+{
+"name": "Panel B1 awning",
+"kind": "box",
+"pos": [
+15.3,
+3.675,
+89.0
+],
+"size": [
+1.4,
+0.15,
+20.0
+],
+"mat": "awning",
+"col": "box",
+"route": -1
+},
+{
+"name": "Panel B1 parapet",
+"kind": "box",
+"pos": [
+33.91,
+7.875,
+89.0
+],
+"size": [
+0.18,
+0.55,
+22.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "AC unit",
+"kind": "box",
+"pos": [
+20.0,
+8.05,
+84.0
+],
+"size": [
+1.1,
+0.9,
+0.8
+],
+"mat": "ac",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "AC unit",
+"kind": "box",
+"pos": [
+28.0,
+8.05,
+93.0
+],
+"size": [
+1.1,
+0.9,
+0.8
+],
+"mat": "ac",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Stairwell exit",
+"kind": "box",
+"pos": [
+30.0,
+8.9,
+82.0
+],
+"size": [
+3.0,
+2.6,
+3.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Stairwell door",
+"kind": "box",
+"pos": [
+28.48,
+8.65,
+82.0
+],
+"size": [
+0.06,
+2.1,
+1.1
+],
+"mat": "door",
+"col": "none",
+"route": -1
+},
+{
+"name": "Panel B2",
+"kind": "box",
+"pos": [
+25.0,
+4.775,
+111.5
+],
+"size": [
+18.0,
+9.55,
+17.0
+],
+"mat": "facade_beige",
+"col": "box",
+"route": -1
+},
+{
+"name": "Panel B2 roof",
+"kind": "box",
+"pos": [
+25.0,
+9.675,
+111.5
+],
+"size": [
+18.1,
+0.25,
+17.1
+],
+"mat": "roof",
+"col": "box",
+"route": -1
+},
+{
+"name": "Panel B2 parapet",
+"kind": "box",
+"pos": [
+33.91,
+10.075,
+111.5
+],
+"size": [
+0.18,
+0.55,
+17.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Panel B2 parapet",
+"kind": "box",
+"pos": [
+16.09,
+10.075,
+111.5
+],
+"size": [
+0.18,
+0.55,
+17.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "AC unit",
+"kind": "box",
+"pos": [
+26.0,
+10.25,
+105.0
+],
+"size": [
+0.8,
+0.9,
+1.1
+],
+"mat": "ac",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "AC unit",
+"kind": "box",
+"pos": [
+26.0,
+10.25,
+106.3
+],
+"size": [
+0.8,
+0.9,
+1.1
+],
+"mat": "ac",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Vent pipe",
+"kind": "cyl",
+"pos": [
+21.0,
+10.4,
+115.0
+],
+"size": [
+0.6,
+1.2,
+0.6
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Satellite dish",
+"kind": "cyl",
+"pos": [
+31.0,
+10.4,
+112.0
+],
+"size": [
+0.9,
+0.1,
+0.9
+],
+"mat": "white",
+"col": "none",
+"rot": [
+60,
+0,
+0
+],
+"route": -1
+},
+{
+"name": "Ledge crate stack B2",
+"kind": "box",
+"pos": [
+25.0,
+8.1,
+98.5
+],
+"size": [
+2.4,
+1.0,
+1.2
+],
+"mat": "wood",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Panel B3",
+"kind": "box",
+"pos": [
+25.0,
+3.375,
+132.5
+],
+"size": [
+18.0,
+6.75,
+19.0
+],
+"mat": "facade_white",
+"col": "box",
+"route": -1
+},
+{
+"name": "Panel B3 roof",
+"kind": "box",
+"pos": [
+25.0,
+6.875,
+132.5
+],
+"size": [
+18.1,
+0.25,
+19.1
+],
+"mat": "roof",
+"col": "box",
+"route": -1
+},
+{
+"name": "Panel B3 shopfront",
+"kind": "box",
+"pos": [
+15.965,
+1.975,
+132.5
+],
+"size": [
+0.05,
+3.65,
+18.4
+],
+"mat": "shop_market",
+"col": "none",
+"route": -1
+},
+{
+"name": "Panel B3 awning",
+"kind": "box",
+"pos": [
+15.3,
+3.675,
+132.5
+],
+"size": [
+1.4,
+0.15,
+17.0
+],
+"mat": "awning",
+"col": "box",
+"route": -1
+},
+{
+"name": "Panel B3 parapet",
+"kind": "box",
+"pos": [
+33.91,
+7.275,
+132.5
+],
+"size": [
+0.18,
+0.55,
+19.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "AC unit",
+"kind": "box",
+"pos": [
+21.0,
+7.45,
+128.0
+],
+"size": [
+1.1,
+0.9,
+0.8
+],
+"mat": "ac",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Billboard post",
+"kind": "box",
+"pos": [
+32.0,
+9.2,
+130.0
+],
+"size": [
+0.2,
+4.4,
+0.2
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Billboard post",
+"kind": "box",
+"pos": [
+32.0,
+9.2,
+136.0
+],
+"size": [
+0.2,
+4.4,
+0.2
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Billboard",
+"kind": "box",
+"pos": [
+32.0,
+10.6,
+133.0
+],
+"size": [
+0.25,
+2.8,
+8.0
+],
+"mat": "billboard",
+"col": "box",
+"route": -1
+},
+{
+"name": "Fire stair landing",
+"kind": "box",
+"pos": [
+26.6,
+5.95,
+142.8
+],
+"size": [
+1.2,
+0.1,
+1.6
+],
+"mat": "grate",
+"col": "box",
+"route": -1
+},
+{
+"name": "Fire stair landing",
+"kind": "box",
+"pos": [
+27.7,
+4.95,
+142.8
+],
+"size": [
+1.2,
+0.1,
+1.6
+],
+"mat": "grate",
+"col": "box",
+"route": -1
+},
+{
+"name": "Fire stair landing",
+"kind": "box",
+"pos": [
+28.8,
+3.95,
+142.8
+],
+"size": [
+1.2,
+0.1,
+1.6
+],
+"mat": "grate",
+"col": "box",
+"route": -1
+},
+{
+"name": "Fire stair landing",
+"kind": "box",
+"pos": [
+29.9,
+2.95,
+142.8
+],
+"size": [
+1.2,
+0.1,
+1.6
+],
+"mat": "grate",
+"col": "box",
+"route": -1
+},
+{
+"name": "Fire stair landing",
+"kind": "box",
+"pos": [
+31.0,
+1.95,
+142.8
+],
+"size": [
+1.2,
+0.1,
+1.6
+],
+"mat": "grate",
+"col": "box",
+"route": -1
+},
+{
+"name": "Fire stair landing",
+"kind": "box",
+"pos": [
+32.1,
+0.95,
+142.8
+],
+"size": [
+1.2,
+0.1,
+1.6
+],
+"mat": "grate",
+"col": "box",
+"route": -1
+},
+{
+"name": "Fire stair landing",
+"kind": "box",
+"pos": [
+33.2,
+-0.05,
+142.8
+],
+"size": [
+1.2,
+0.1,
+1.6
+],
+"mat": "grate",
+"col": "box",
+"route": -1
+},
+{
+"name": "Fire stair rail",
+"kind": "box",
+"pos": [
+29.95,
+3.95,
+143.585
+],
+"size": [
+8.1,
+7.9,
+0.07
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Crane plate 1",
+"kind": "box",
+"pos": [
+21.0,
+6.92,
+145.5
+],
+"size": [
+3.0,
+0.16,
+3.0
+],
+"mat": "hazard",
+"col": "box",
+"role": "moving",
+"data": [
+0.0,
+0.0,
+9.0,
+6.0,
+32.4
+],
+"route": -1
+},
+{
+"name": "Crane plate 2",
+"kind": "box",
+"pos": [
+21.0,
+7.52,
+225.5
+],
+"size": [
+3.0,
+0.16,
+3.0
+],
+"mat": "hazard",
+"col": "box",
+"role": "moving",
+"data": [
+0.0,
+0.0,
+9.0,
+6.5,
+32.4
+],
+"route": -1
+},
+{
+"name": "Frame C1 slab",
+"kind": "box",
+"pos": [
+26.0,
+3.35,
+172.0
+],
+"size": [
+16.0,
+0.3,
+28.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C1 slab",
+"kind": "box",
+"pos": [
+26.0,
+6.85,
+172.0
+],
+"size": [
+16.0,
+0.3,
+28.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C1 column",
+"kind": "box",
+"pos": [
+18.3,
+3.35,
+158.3
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C1 column",
+"kind": "box",
+"pos": [
+18.3,
+3.35,
+164.0
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C1 column",
+"kind": "box",
+"pos": [
+18.3,
+3.35,
+170.0
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C1 column",
+"kind": "box",
+"pos": [
+18.3,
+3.35,
+176.0
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C1 column",
+"kind": "box",
+"pos": [
+18.3,
+3.35,
+182.0
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C1 column",
+"kind": "box",
+"pos": [
+18.3,
+3.35,
+185.7
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C1 column",
+"kind": "box",
+"pos": [
+26.0,
+3.35,
+158.3
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C1 column",
+"kind": "box",
+"pos": [
+26.0,
+3.35,
+164.0
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C1 column",
+"kind": "box",
+"pos": [
+26.0,
+3.35,
+170.0
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C1 column",
+"kind": "box",
+"pos": [
+26.0,
+3.35,
+176.0
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C1 column",
+"kind": "box",
+"pos": [
+26.0,
+3.35,
+182.0
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C1 column",
+"kind": "box",
+"pos": [
+26.0,
+3.35,
+185.7
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C1 column",
+"kind": "box",
+"pos": [
+33.7,
+3.35,
+158.3
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C1 column",
+"kind": "box",
+"pos": [
+33.7,
+3.35,
+164.0
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C1 column",
+"kind": "box",
+"pos": [
+33.7,
+3.35,
+170.0
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C1 column",
+"kind": "box",
+"pos": [
+33.7,
+3.35,
+176.0
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C1 column",
+"kind": "box",
+"pos": [
+33.7,
+3.35,
+182.0
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C1 column",
+"kind": "box",
+"pos": [
+33.7,
+3.35,
+185.7
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C1 rebar",
+"kind": "box",
+"pos": [
+26.0,
+4.1,
+158.05
+],
+"size": [
+15.5,
+0.04,
+0.04
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Frame C1 rebar",
+"kind": "box",
+"pos": [
+26.0,
+7.6,
+158.05
+],
+"size": [
+15.5,
+0.04,
+0.04
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Frame C1 rebar",
+"kind": "box",
+"pos": [
+26.0,
+4.1,
+185.95
+],
+"size": [
+15.5,
+0.04,
+0.04
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Frame C1 rebar",
+"kind": "box",
+"pos": [
+26.0,
+7.6,
+185.95
+],
+"size": [
+15.5,
+0.04,
+0.04
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Frame C2 slab",
+"kind": "box",
+"pos": [
+18.7,
+3.35,
+208.0
+],
+"size": [
+1.4,
+0.3,
+28.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C2 slab",
+"kind": "box",
+"pos": [
+28.3,
+3.35,
+208.0
+],
+"size": [
+11.4,
+0.3,
+28.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C2 slab",
+"kind": "box",
+"pos": [
+21.0,
+3.35,
+196.2
+],
+"size": [
+3.2,
+0.3,
+4.4
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C2 slab",
+"kind": "box",
+"pos": [
+21.0,
+3.35,
+211.8
+],
+"size": [
+3.2,
+0.3,
+20.4
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C2 slab",
+"kind": "box",
+"pos": [
+18.7,
+6.85,
+208.0
+],
+"size": [
+1.4,
+0.3,
+28.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C2 slab",
+"kind": "box",
+"pos": [
+28.3,
+6.85,
+208.0
+],
+"size": [
+11.4,
+0.3,
+28.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C2 slab",
+"kind": "box",
+"pos": [
+21.0,
+6.85,
+196.2
+],
+"size": [
+3.2,
+0.3,
+4.4
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C2 slab",
+"kind": "box",
+"pos": [
+21.0,
+6.85,
+211.8
+],
+"size": [
+3.2,
+0.3,
+20.4
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C2 column",
+"kind": "box",
+"pos": [
+18.3,
+3.35,
+194.3
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C2 column",
+"kind": "box",
+"pos": [
+18.3,
+3.35,
+200.0
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C2 column",
+"kind": "box",
+"pos": [
+18.3,
+3.35,
+206.0
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C2 column",
+"kind": "box",
+"pos": [
+18.3,
+3.35,
+212.0
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C2 column",
+"kind": "box",
+"pos": [
+18.3,
+3.35,
+218.0
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C2 column",
+"kind": "box",
+"pos": [
+18.3,
+3.35,
+221.7
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C2 column",
+"kind": "box",
+"pos": [
+26.0,
+3.35,
+194.3
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C2 column",
+"kind": "box",
+"pos": [
+26.0,
+3.35,
+200.0
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C2 column",
+"kind": "box",
+"pos": [
+26.0,
+3.35,
+206.0
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C2 column",
+"kind": "box",
+"pos": [
+26.0,
+3.35,
+212.0
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C2 column",
+"kind": "box",
+"pos": [
+26.0,
+3.35,
+218.0
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C2 column",
+"kind": "box",
+"pos": [
+26.0,
+3.35,
+221.7
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C2 column",
+"kind": "box",
+"pos": [
+33.7,
+3.35,
+194.3
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C2 column",
+"kind": "box",
+"pos": [
+33.7,
+3.35,
+200.0
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C2 column",
+"kind": "box",
+"pos": [
+33.7,
+3.35,
+206.0
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C2 column",
+"kind": "box",
+"pos": [
+33.7,
+3.35,
+212.0
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C2 column",
+"kind": "box",
+"pos": [
+33.7,
+3.35,
+218.0
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C2 column",
+"kind": "box",
+"pos": [
+33.7,
+3.35,
+221.7
+],
+"size": [
+0.45,
+6.7,
+0.45
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Frame C2 rebar",
+"kind": "box",
+"pos": [
+26.0,
+4.1,
+194.05
+],
+"size": [
+15.5,
+0.04,
+0.04
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Frame C2 rebar",
+"kind": "box",
+"pos": [
+26.0,
+7.6,
+194.05
+],
+"size": [
+15.5,
+0.04,
+0.04
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Frame C2 rebar",
+"kind": "box",
+"pos": [
+26.0,
+4.1,
+221.95
+],
+"size": [
+15.5,
+0.04,
+0.04
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Frame C2 rebar",
+"kind": "box",
+"pos": [
+26.0,
+7.6,
+221.95
+],
+"size": [
+15.5,
+0.04,
+0.04
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Balance beam",
+"kind": "box",
+"pos": [
+26.0,
+6.9,
+190.0
+],
+"size": [
+0.4,
+0.2,
+8.0
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Beam plank",
+"kind": "box",
+"pos": [
+31.0,
+6.94,
+190.0
+],
+"size": [
+1.2,
+0.12,
+8.0
+],
+"mat": "wood",
+"col": "box",
+"route": -1
+},
+{
+"name": "Scaffold ramp 1",
+"kind": "box",
+"pos": [
+17.0,
+1.75,
+168.0
+],
+"size": [
+1.6,
+0.12,
+8.95
+],
+"mat": "wood",
+"col": "box",
+"rot": [
+-23.6,
+0,
+0
+],
+"route": -1
+},
+{
+"name": "Scaffold landing 1",
+"kind": "box",
+"pos": [
+17.1,
+3.44,
+173.0
+],
+"size": [
+1.8,
+0.12,
+2.0
+],
+"mat": "wood",
+"col": "box",
+"route": -1
+},
+{
+"name": "Scaffold ramp 2",
+"kind": "box",
+"pos": [
+17.0,
+5.25,
+178.0
+],
+"size": [
+1.6,
+0.12,
+8.95
+],
+"mat": "wood",
+"col": "box",
+"rot": [
+-23.6,
+0,
+0
+],
+"route": -1
+},
+{
+"name": "Scaffold pipe",
+"kind": "cyl",
+"pos": [
+16.15,
+3.6,
+163.0
+],
+"size": [
+0.08,
+7.2,
+0.08
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Scaffold pipe",
+"kind": "cyl",
+"pos": [
+17.85,
+3.6,
+163.0
+],
+"size": [
+0.08,
+7.2,
+0.08
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Scaffold pipe",
+"kind": "cyl",
+"pos": [
+16.15,
+3.6,
+167.0
+],
+"size": [
+0.08,
+7.2,
+0.08
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Scaffold pipe",
+"kind": "cyl",
+"pos": [
+17.85,
+3.6,
+167.0
+],
+"size": [
+0.08,
+7.2,
+0.08
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Scaffold pipe",
+"kind": "cyl",
+"pos": [
+16.15,
+3.6,
+171.0
+],
+"size": [
+0.08,
+7.2,
+0.08
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Scaffold pipe",
+"kind": "cyl",
+"pos": [
+17.85,
+3.6,
+171.0
+],
+"size": [
+0.08,
+7.2,
+0.08
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Scaffold pipe",
+"kind": "cyl",
+"pos": [
+16.15,
+3.6,
+175.0
+],
+"size": [
+0.08,
+7.2,
+0.08
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Scaffold pipe",
+"kind": "cyl",
+"pos": [
+17.85,
+3.6,
+175.0
+],
+"size": [
+0.08,
+7.2,
+0.08
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Scaffold pipe",
+"kind": "cyl",
+"pos": [
+16.15,
+3.6,
+179.0
+],
+"size": [
+0.08,
+7.2,
+0.08
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Scaffold pipe",
+"kind": "cyl",
+"pos": [
+17.85,
+3.6,
+179.0
+],
+"size": [
+0.08,
+7.2,
+0.08
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Scaffold pipe",
+"kind": "cyl",
+"pos": [
+16.15,
+3.6,
+183.0
+],
+"size": [
+0.08,
+7.2,
+0.08
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Scaffold pipe",
+"kind": "cyl",
+"pos": [
+17.85,
+3.6,
+183.0
+],
+"size": [
+0.08,
+7.2,
+0.08
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Scaffold rail",
+"kind": "box",
+"pos": [
+16.15,
+4.45,
+173.0
+],
+"size": [
+0.1,
+7.1,
+20.0
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Site lift",
+"kind": "box",
+"pos": [
+21.0,
+0.08,
+200.0
+],
+"size": [
+2.6,
+0.16,
+2.6
+],
+"mat": "hazard",
+"col": "box",
+"role": "moving",
+"data": [
+0.0,
+6.92,
+0.0,
+7.0
+],
+"route": -1
+},
+{
+"name": "Lift guide",
+"kind": "cyl",
+"pos": [
+19.6,
+4.6,
+200.0
+],
+"size": [
+0.12,
+9.2,
+0.12
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Lift guide",
+"kind": "cyl",
+"pos": [
+22.4,
+4.6,
+200.0
+],
+"size": [
+0.12,
+9.2,
+0.12
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Site office",
+"kind": "box",
+"pos": [
+29.0,
+8.3,
+214.0
+],
+"size": [
+5.0,
+2.6,
+2.4
+],
+"mat": "container_blue",
+"col": "box",
+"route": -1
+},
+{
+"name": "Site office door",
+"kind": "box",
+"pos": [
+26.47,
+8.05,
+214.0
+],
+"size": [
+0.06,
+2.0,
+1.0
+],
+"mat": "door",
+"col": "none",
+"route": -1
+},
+{
+"name": "Crane mast",
+"kind": "box",
+"pos": [
+21.0,
+16.6,
+190.0
+],
+"size": [
+1.6,
+33.2,
+1.6
+],
+"mat": "crane",
+"col": "box",
+"route": -1
+},
+{
+"name": "Crane jib",
+"kind": "box",
+"pos": [
+21.0,
+33.0,
+188.0
+],
+"size": [
+1.2,
+1.2,
+100.0
+],
+"mat": "crane",
+"col": "none",
+"route": -1
+},
+{
+"name": "Crane cabin",
+"kind": "box",
+"pos": [
+21.0,
+31.4,
+191.6
+],
+"size": [
+1.8,
+1.8,
+1.8
+],
+"mat": "glass",
+"col": "none",
+"route": -1
+},
+{
+"name": "Crane counterweight",
+"kind": "box",
+"pos": [
+21.0,
+31.6,
+181.0
+],
+"size": [
+2.4,
+2.4,
+4.0
+],
+"mat": "concrete",
+"col": "none",
+"route": -1
+},
+{
+"name": "Container",
+"kind": "box",
+"pos": [
+40.0,
+1.45,
+165.0
+],
+"size": [
+2.44,
+2.6,
+6.06
+],
+"mat": "container_red",
+"col": "box",
+"route": -1
+},
+{
+"name": "Container",
+"kind": "box",
+"pos": [
+40.0,
+4.05,
+166.0
+],
+"size": [
+2.44,
+2.6,
+6.06
+],
+"mat": "container_blue",
+"col": "box",
+"route": -1
+},
+{
+"name": "Sand pile",
+"kind": "box",
+"pos": [
+44.0,
+0.8,
+205.0
+],
+"size": [
+6.0,
+1.6,
+6.0
+],
+"mat": "sand",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Concrete pipe",
+"kind": "cyl",
+"pos": [
+38.0,
+0.9,
+214.0
+],
+"size": [
+1.5,
+2.4,
+1.5
+],
+"mat": "concrete",
+"col": "box",
+"rot": [
+0,
+0,
+90
+],
+"route": -1
+},
+{
+"name": "Concrete pipe",
+"kind": "cyl",
+"pos": [
+39.6,
+0.9,
+214.0
+],
+"size": [
+1.5,
+2.4,
+1.5
+],
+"mat": "concrete",
+"col": "box",
+"rot": [
+0,
+0,
+90
+],
+"route": -1
+},
+{
+"name": "Concrete pipe",
+"kind": "cyl",
+"pos": [
+41.2,
+0.9,
+214.0
+],
+"size": [
+1.5,
+2.4,
+1.5
+],
+"mat": "concrete",
+"col": "box",
+"rot": [
+0,
+0,
+90
+],
+"route": -1
+},
+{
+"name": "Concrete pipe",
+"kind": "cyl",
+"pos": [
+42.8,
+0.9,
+214.0
+],
+"size": [
+1.5,
+2.4,
+1.5
+],
+"mat": "concrete",
+"col": "box",
+"rot": [
+0,
+0,
+90
+],
+"route": -1
+},
+{
+"name": "Cement bags",
+"kind": "box",
+"pos": [
+12.8,
+0.55,
+202.0
+],
+"size": [
+1.2,
+0.3,
+0.8
+],
+"mat": "sand",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Cement bags",
+"kind": "box",
+"pos": [
+12.8,
+0.85,
+202.1
+],
+"size": [
+1.2,
+0.3,
+0.8
+],
+"mat": "sand",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Cement bags",
+"kind": "box",
+"pos": [
+12.8,
+1.15,
+202.2
+],
+"size": [
+1.2,
+0.3,
+0.8
+],
+"mat": "sand",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Site fence",
+"kind": "box",
+"pos": [
+15.9,
+1.375,
+190.0
+],
+"size": [
+0.2,
+2.45,
+64.0
+],
+"mat": "fence",
+"col": "box",
+"route": -1
+},
+{
+"name": "Gallery post",
+"kind": "box",
+"pos": [
+8.8,
+1.45,
+158.0
+],
+"size": [
+0.12,
+2.6,
+0.12
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Gallery post",
+"kind": "box",
+"pos": [
+8.8,
+1.45,
+162.0
+],
+"size": [
+0.12,
+2.6,
+0.12
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Gallery post",
+"kind": "box",
+"pos": [
+8.8,
+1.45,
+166.0
+],
+"size": [
+0.12,
+2.6,
+0.12
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Gallery post",
+"kind": "box",
+"pos": [
+8.8,
+1.45,
+170.0
+],
+"size": [
+0.12,
+2.6,
+0.12
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Gallery post",
+"kind": "box",
+"pos": [
+8.8,
+1.45,
+174.0
+],
+"size": [
+0.12,
+2.6,
+0.12
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Gallery post",
+"kind": "box",
+"pos": [
+8.8,
+1.45,
+178.0
+],
+"size": [
+0.12,
+2.6,
+0.12
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Gallery post",
+"kind": "box",
+"pos": [
+8.8,
+1.45,
+182.0
+],
+"size": [
+0.12,
+2.6,
+0.12
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Gallery post",
+"kind": "box",
+"pos": [
+8.8,
+1.45,
+186.0
+],
+"size": [
+0.12,
+2.6,
+0.12
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Gallery post",
+"kind": "box",
+"pos": [
+8.8,
+1.45,
+190.0
+],
+"size": [
+0.12,
+2.6,
+0.12
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Gallery post",
+"kind": "box",
+"pos": [
+8.8,
+1.45,
+194.0
+],
+"size": [
+0.12,
+2.6,
+0.12
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Gallery post",
+"kind": "box",
+"pos": [
+8.8,
+1.45,
+198.0
+],
+"size": [
+0.12,
+2.6,
+0.12
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Gallery post",
+"kind": "box",
+"pos": [
+8.8,
+1.45,
+202.0
+],
+"size": [
+0.12,
+2.6,
+0.12
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Gallery post",
+"kind": "box",
+"pos": [
+8.8,
+1.45,
+206.0
+],
+"size": [
+0.12,
+2.6,
+0.12
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Gallery post",
+"kind": "box",
+"pos": [
+8.8,
+1.45,
+210.0
+],
+"size": [
+0.12,
+2.6,
+0.12
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Gallery post",
+"kind": "box",
+"pos": [
+8.8,
+1.45,
+214.0
+],
+"size": [
+0.12,
+2.6,
+0.12
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Gallery post",
+"kind": "box",
+"pos": [
+8.8,
+1.45,
+218.0
+],
+"size": [
+0.12,
+2.6,
+0.12
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Gallery post",
+"kind": "box",
+"pos": [
+8.8,
+1.45,
+222.0
+],
+"size": [
+0.12,
+2.6,
+0.12
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Gallery roof",
+"kind": "box",
+"pos": [
+12.3,
+2.825,
+190.0
+],
+"size": [
+7.4,
+0.15,
+64.0
+],
+"mat": "wood",
+"col": "box",
+"route": -1
+},
+{
+"name": "Gallery roof edge",
+"kind": "box",
+"pos": [
+8.7,
+3.0,
+190.0
+],
+"size": [
+0.2,
+0.2,
+64.0
+],
+"mat": "hazard",
+"col": "box",
+"route": -1
+},
+{
+"name": "Pallet stack",
+"kind": "box",
+"pos": [
+10.2,
+0.75,
+156.8
+],
+"size": [
+1.2,
+1.2,
+1.0
+],
+"mat": "wood",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Panel D1",
+"kind": "box",
+"pos": [
+25.0,
+4.375,
+250.0
+],
+"size": [
+18.0,
+8.75,
+24.0
+],
+"mat": "facade_beige",
+"col": "box",
+"route": -1
+},
+{
+"name": "Panel D1 roof",
+"kind": "box",
+"pos": [
+25.0,
+8.875,
+250.0
+],
+"size": [
+18.1,
+0.25,
+24.1
+],
+"mat": "roof",
+"col": "box",
+"route": -1
+},
+{
+"name": "Panel D1 shopfront",
+"kind": "box",
+"pos": [
+15.965,
+1.975,
+250.0
+],
+"size": [
+0.05,
+3.65,
+23.4
+],
+"mat": "shop_cafe",
+"col": "none",
+"route": -1
+},
+{
+"name": "Panel D1 awning",
+"kind": "box",
+"pos": [
+15.3,
+3.675,
+250.0
+],
+"size": [
+1.4,
+0.15,
+22.0
+],
+"mat": "awning",
+"col": "box",
+"route": -1
+},
+{
+"name": "Panel D1 parapet",
+"kind": "box",
+"pos": [
+33.91,
+9.275,
+250.0
+],
+"size": [
+0.18,
+0.55,
+24.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Panel D1 parapet",
+"kind": "box",
+"pos": [
+16.09,
+9.275,
+250.0
+],
+"size": [
+0.18,
+0.55,
+24.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Panel D1 parapet",
+"kind": "box",
+"pos": [
+25.0,
+9.275,
+261.91
+],
+"size": [
+18.0,
+0.55,
+0.18
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "AC unit",
+"kind": "box",
+"pos": [
+21.0,
+9.45,
+245.0
+],
+"size": [
+1.1,
+0.9,
+0.8
+],
+"mat": "ac",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Vent pipe",
+"kind": "cyl",
+"pos": [
+27.0,
+9.6,
+256.0
+],
+"size": [
+0.6,
+1.2,
+0.6
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Penthouse",
+"kind": "box",
+"pos": [
+28.0,
+10.4,
+248.0
+],
+"size": [
+6.0,
+2.8,
+6.0
+],
+"mat": "facade_white",
+"col": "box",
+"route": -1
+},
+{
+"name": "Panel D2",
+"kind": "box",
+"pos": [
+25.0,
+5.875,
+282.5
+],
+"size": [
+18.0,
+11.75,
+35.0
+],
+"mat": "facade_grey",
+"col": "box",
+"route": -1
+},
+{
+"name": "Panel D2 roof",
+"kind": "box",
+"pos": [
+25.0,
+11.875,
+282.5
+],
+"size": [
+18.1,
+0.25,
+35.1
+],
+"mat": "roof",
+"col": "box",
+"route": -1
+},
+{
+"name": "Panel D2 parapet",
+"kind": "box",
+"pos": [
+33.91,
+12.275,
+282.5
+],
+"size": [
+0.18,
+0.55,
+35.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Panel D2 parapet",
+"kind": "box",
+"pos": [
+16.09,
+12.275,
+282.5
+],
+"size": [
+0.18,
+0.55,
+35.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Panel D2 parapet",
+"kind": "box",
+"pos": [
+25.0,
+12.275,
+265.09
+],
+"size": [
+18.0,
+0.55,
+0.18
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Panel D2 parapet",
+"kind": "box",
+"pos": [
+25.0,
+12.275,
+299.91
+],
+"size": [
+18.0,
+0.55,
+0.18
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Water tank",
+"kind": "cyl",
+"pos": [
+26.0,
+13.6,
+280.0
+],
+"size": [
+2.2,
+2.2,
+2.2
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tank leg",
+"kind": "box",
+"pos": [
+25.3,
+12.25,
+280.0
+],
+"size": [
+0.15,
+0.5,
+1.8
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tank leg",
+"kind": "box",
+"pos": [
+26.7,
+12.25,
+280.0
+],
+"size": [
+0.15,
+0.5,
+1.8
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Antenna mast",
+"kind": "cyl",
+"pos": [
+30.0,
+14.0,
+290.0
+],
+"size": [
+0.08,
+4.0,
+0.08
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Antenna arm",
+"kind": "box",
+"pos": [
+30.0,
+15.4,
+290.0
+],
+"size": [
+1.6,
+0.05,
+0.05
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Entrance canopy",
+"kind": "box",
+"pos": [
+15.1,
+2.875,
+250.0
+],
+"size": [
+1.8,
+0.15,
+6.0
+],
+"mat": "awning",
+"col": "box",
+"route": -1
+},
+{
+"name": "D1 entrance door",
+"kind": "box",
+"pos": [
+15.96,
+1.35,
+250.0
+],
+"size": [
+0.06,
+2.4,
+1.6
+],
+"mat": "door",
+"col": "none",
+"route": -1
+},
+{
+"name": "West Building1_Large",
+"kind": "model",
+"model": "Building1_Large",
+"pos": [
+-17.5,
+0.15,
+-47.0
+],
+"size": [
+22.0,
+30.0,
+26.0
+],
+"fit": "l",
+"yaw": 0,
+"col": "bounds",
+"align": [
+1,
+-1,
+0
+],
+"route": -1
+},
+{
+"name": "West Building2_Small",
+"kind": "model",
+"model": "Building2_Small",
+"pos": [
+-17.5,
+0.15,
+-25.5
+],
+"size": [
+22.0,
+30.0,
+13.0
+],
+"fit": "l",
+"yaw": 0,
+"col": "bounds",
+"align": [
+1,
+-1,
+0
+],
+"route": -1
+},
+{
+"name": "West Building3_Big",
+"kind": "model",
+"model": "Building3_Big",
+"pos": [
+-17.5,
+0.15,
+-9.0
+],
+"size": [
+22.0,
+30.0,
+16.0
+],
+"fit": "l",
+"yaw": 0,
+"col": "bounds",
+"align": [
+1,
+-1,
+0
+],
+"route": -1
+},
+{
+"name": "West Building2_Large",
+"kind": "model",
+"model": "Building2_Large",
+"pos": [
+-17.5,
+0.15,
+11.0
+],
+"size": [
+22.0,
+30.0,
+20.0
+],
+"fit": "l",
+"yaw": 0,
+"col": "bounds",
+"align": [
+1,
+-1,
+0
+],
+"route": -1
+},
+{
+"name": "West Building1_Small",
+"kind": "model",
+"model": "Building1_Small",
+"pos": [
+-17.5,
+0.15,
+29.5
+],
+"size": [
+22.0,
+30.0,
+13.0
+],
+"fit": "l",
+"yaw": 0,
+"col": "bounds",
+"align": [
+1,
+-1,
+0
+],
+"route": -1
+},
+{
+"name": "West Building4",
+"kind": "model",
+"model": "Building4",
+"pos": [
+-17.5,
+0.15,
+46.0
+],
+"size": [
+22.0,
+30.0,
+16.0
+],
+"fit": "l",
+"yaw": 0,
+"col": "bounds",
+"align": [
+1,
+-1,
+0
+],
+"route": -1
+},
+{
+"name": "West Building4",
+"kind": "model",
+"model": "Building4",
+"pos": [
+-17.5,
+0.15,
+88.0
+],
+"size": [
+22.0,
+30.0,
+16.0
+],
+"fit": "l",
+"yaw": 0,
+"col": "bounds",
+"align": [
+1,
+-1,
+0
+],
+"route": -1
+},
+{
+"name": "West Building3_Small",
+"kind": "model",
+"model": "Building3_Small",
+"pos": [
+-17.5,
+0.15,
+104.5
+],
+"size": [
+22.0,
+30.0,
+13.0
+],
+"fit": "l",
+"yaw": 0,
+"col": "bounds",
+"align": [
+1,
+-1,
+0
+],
+"route": -1
+},
+{
+"name": "West Building1_Large",
+"kind": "model",
+"model": "Building1_Large",
+"pos": [
+-17.5,
+0.15,
+126.0
+],
+"size": [
+22.0,
+30.0,
+26.0
+],
+"fit": "l",
+"yaw": 0,
+"col": "bounds",
+"align": [
+1,
+-1,
+0
+],
+"route": -1
+},
+{
+"name": "West Building4",
+"kind": "model",
+"model": "Building4",
+"pos": [
+-17.5,
+0.15,
+165.0
+],
+"size": [
+22.0,
+30.0,
+16.0
+],
+"fit": "l",
+"yaw": 0,
+"col": "bounds",
+"align": [
+1,
+-1,
+0
+],
+"route": -1
+},
+{
+"name": "West Building3_Small",
+"kind": "model",
+"model": "Building3_Small",
+"pos": [
+-17.5,
+0.15,
+181.5
+],
+"size": [
+22.0,
+30.0,
+13.0
+],
+"fit": "l",
+"yaw": 0,
+"col": "bounds",
+"align": [
+1,
+-1,
+0
+],
+"route": -1
+},
+{
+"name": "West Building1_Large",
+"kind": "model",
+"model": "Building1_Large",
+"pos": [
+-17.5,
+0.15,
+203.0
+],
+"size": [
+22.0,
+30.0,
+26.0
+],
+"fit": "l",
+"yaw": 0,
+"col": "bounds",
+"align": [
+1,
+-1,
+0
+],
+"route": -1
+},
+{
+"name": "West Building3_Small",
+"kind": "model",
+"model": "Building3_Small",
+"pos": [
+-17.5,
+0.15,
+244.5
+],
+"size": [
+22.0,
+30.0,
+13.0
+],
+"fit": "l",
+"yaw": 0,
+"col": "bounds",
+"align": [
+1,
+-1,
+0
+],
+"route": -1
+},
+{
+"name": "West Building1_Large",
+"kind": "model",
+"model": "Building1_Large",
+"pos": [
+-17.5,
+0.15,
+266.0
+],
+"size": [
+22.0,
+30.0,
+26.0
+],
+"fit": "l",
+"yaw": 0,
+"col": "bounds",
+"align": [
+1,
+-1,
+0
+],
+"route": -1
+},
+{
+"name": "West Building2_Small",
+"kind": "model",
+"model": "Building2_Small",
+"pos": [
+-17.5,
+0.15,
+287.5
+],
+"size": [
+22.0,
+30.0,
+13.0
+],
+"fit": "l",
+"yaw": 0,
+"col": "bounds",
+"align": [
+1,
+-1,
+0
+],
+"route": -1
+},
+{
+"name": "West Building3_Big",
+"kind": "model",
+"model": "Building3_Big",
+"pos": [
+-17.5,
+0.15,
+304.0
+],
+"size": [
+22.0,
+30.0,
+16.0
+],
+"fit": "l",
+"yaw": 0,
+"col": "bounds",
+"align": [
+1,
+-1,
+0
+],
+"route": -1
+},
+{
+"name": "West Building2_Large",
+"kind": "model",
+"model": "Building2_Large",
+"pos": [
+-17.5,
+0.15,
+324.0
+],
+"size": [
+22.0,
+30.0,
+20.0
+],
+"fit": "l",
+"yaw": 0,
+"col": "bounds",
+"align": [
+1,
+-1,
+0
+],
+"route": -1
+},
+{
+"name": "West Building1_Small",
+"kind": "model",
+"model": "Building1_Small",
+"pos": [
+-17.5,
+0.15,
+342.5
+],
+"size": [
+22.0,
+30.0,
+13.0
+],
+"fit": "l",
+"yaw": 0,
+"col": "bounds",
+"align": [
+1,
+-1,
+0
+],
+"route": -1
+},
+{
+"name": "Tower 0",
+"kind": "box",
+"pos": [
+60.0,
+13.375,
+20.0
+],
+"size": [
+16.0,
+26.75,
+36.0
+],
+"mat": "facade_white",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 0 roof",
+"kind": "box",
+"pos": [
+60.0,
+26.875,
+20.0
+],
+"size": [
+16.1,
+0.25,
+36.1
+],
+"mat": "roof",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 0 parapet",
+"kind": "box",
+"pos": [
+67.91,
+27.275,
+20.0
+],
+"size": [
+0.18,
+0.55,
+36.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 0 parapet",
+"kind": "box",
+"pos": [
+52.09,
+27.275,
+20.0
+],
+"size": [
+0.18,
+0.55,
+36.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 0 parapet",
+"kind": "box",
+"pos": [
+60.0,
+27.275,
+2.09
+],
+"size": [
+16.0,
+0.55,
+0.18
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 0 parapet",
+"kind": "box",
+"pos": [
+60.0,
+27.275,
+37.91
+],
+"size": [
+16.0,
+0.55,
+0.18
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 1",
+"kind": "box",
+"pos": [
+62.0,
+16.375,
+110.0
+],
+"size": [
+16.0,
+32.75,
+36.0
+],
+"mat": "facade_grey",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 1 roof",
+"kind": "box",
+"pos": [
+62.0,
+32.875,
+110.0
+],
+"size": [
+16.1,
+0.25,
+36.1
+],
+"mat": "roof",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 1 parapet",
+"kind": "box",
+"pos": [
+69.91,
+33.275,
+110.0
+],
+"size": [
+0.18,
+0.55,
+36.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 1 parapet",
+"kind": "box",
+"pos": [
+54.09,
+33.275,
+110.0
+],
+"size": [
+0.18,
+0.55,
+36.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 1 parapet",
+"kind": "box",
+"pos": [
+62.0,
+33.275,
+92.09
+],
+"size": [
+16.0,
+0.55,
+0.18
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 1 parapet",
+"kind": "box",
+"pos": [
+62.0,
+33.275,
+127.91
+],
+"size": [
+16.0,
+0.55,
+0.18
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 2",
+"kind": "box",
+"pos": [
+64.0,
+13.375,
+200.0
+],
+"size": [
+16.0,
+26.75,
+36.0
+],
+"mat": "facade_beige",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 2 roof",
+"kind": "box",
+"pos": [
+64.0,
+26.875,
+200.0
+],
+"size": [
+16.1,
+0.25,
+36.1
+],
+"mat": "roof",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 2 parapet",
+"kind": "box",
+"pos": [
+71.91,
+27.275,
+200.0
+],
+"size": [
+0.18,
+0.55,
+36.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 2 parapet",
+"kind": "box",
+"pos": [
+56.09,
+27.275,
+200.0
+],
+"size": [
+0.18,
+0.55,
+36.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 2 parapet",
+"kind": "box",
+"pos": [
+64.0,
+27.275,
+182.09
+],
+"size": [
+16.0,
+0.55,
+0.18
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 2 parapet",
+"kind": "box",
+"pos": [
+64.0,
+27.275,
+217.91
+],
+"size": [
+16.0,
+0.55,
+0.18
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 3",
+"kind": "box",
+"pos": [
+58.0,
+17.875,
+280.0
+],
+"size": [
+16.0,
+35.75,
+36.0
+],
+"mat": "facade_white",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 3 roof",
+"kind": "box",
+"pos": [
+58.0,
+35.875,
+280.0
+],
+"size": [
+16.1,
+0.25,
+36.1
+],
+"mat": "roof",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 3 parapet",
+"kind": "box",
+"pos": [
+65.91,
+36.275,
+280.0
+],
+"size": [
+0.18,
+0.55,
+36.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 3 parapet",
+"kind": "box",
+"pos": [
+50.09,
+36.275,
+280.0
+],
+"size": [
+0.18,
+0.55,
+36.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 3 parapet",
+"kind": "box",
+"pos": [
+58.0,
+36.275,
+262.09
+],
+"size": [
+16.0,
+0.55,
+0.18
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 3 parapet",
+"kind": "box",
+"pos": [
+58.0,
+36.275,
+297.91
+],
+"size": [
+16.0,
+0.55,
+0.18
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 4",
+"kind": "box",
+"pos": [
+-62.0,
+14.875,
+40.0
+],
+"size": [
+16.0,
+29.75,
+36.0
+],
+"mat": "facade_grey",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 4 roof",
+"kind": "box",
+"pos": [
+-62.0,
+29.875,
+40.0
+],
+"size": [
+16.1,
+0.25,
+36.1
+],
+"mat": "roof",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 4 parapet",
+"kind": "box",
+"pos": [
+-54.09,
+30.275,
+40.0
+],
+"size": [
+0.18,
+0.55,
+36.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 4 parapet",
+"kind": "box",
+"pos": [
+-69.91,
+30.275,
+40.0
+],
+"size": [
+0.18,
+0.55,
+36.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 4 parapet",
+"kind": "box",
+"pos": [
+-62.0,
+30.275,
+22.09
+],
+"size": [
+16.0,
+0.55,
+0.18
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 4 parapet",
+"kind": "box",
+"pos": [
+-62.0,
+30.275,
+57.91
+],
+"size": [
+16.0,
+0.55,
+0.18
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 5",
+"kind": "box",
+"pos": [
+-60.0,
+17.875,
+160.0
+],
+"size": [
+16.0,
+35.75,
+36.0
+],
+"mat": "facade_beige",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 5 roof",
+"kind": "box",
+"pos": [
+-60.0,
+35.875,
+160.0
+],
+"size": [
+16.1,
+0.25,
+36.1
+],
+"mat": "roof",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 5 parapet",
+"kind": "box",
+"pos": [
+-52.09,
+36.275,
+160.0
+],
+"size": [
+0.18,
+0.55,
+36.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 5 parapet",
+"kind": "box",
+"pos": [
+-67.91,
+36.275,
+160.0
+],
+"size": [
+0.18,
+0.55,
+36.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 5 parapet",
+"kind": "box",
+"pos": [
+-60.0,
+36.275,
+142.09
+],
+"size": [
+16.0,
+0.55,
+0.18
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 5 parapet",
+"kind": "box",
+"pos": [
+-60.0,
+36.275,
+177.91
+],
+"size": [
+16.0,
+0.55,
+0.18
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 6",
+"kind": "box",
+"pos": [
+-64.0,
+13.375,
+250.0
+],
+"size": [
+16.0,
+26.75,
+36.0
+],
+"mat": "facade_white",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 6 roof",
+"kind": "box",
+"pos": [
+-64.0,
+26.875,
+250.0
+],
+"size": [
+16.1,
+0.25,
+36.1
+],
+"mat": "roof",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 6 parapet",
+"kind": "box",
+"pos": [
+-56.09,
+27.275,
+250.0
+],
+"size": [
+0.18,
+0.55,
+36.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 6 parapet",
+"kind": "box",
+"pos": [
+-71.91,
+27.275,
+250.0
+],
+"size": [
+0.18,
+0.55,
+36.0
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 6 parapet",
+"kind": "box",
+"pos": [
+-64.0,
+27.275,
+232.09
+],
+"size": [
+16.0,
+0.55,
+0.18
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Tower 6 parapet",
+"kind": "box",
+"pos": [
+-64.0,
+27.275,
+267.91
+],
+"size": [
+16.0,
+0.55,
+0.18
+],
+"mat": "concrete",
+"col": "box",
+"route": -1
+},
+{
+"name": "Street lamp",
+"kind": "empty",
+"pos": [
+8.7,
+0.15,
+-30.0
+],
+"role": "lamp",
+"data": [
+-1.0
+],
+"route": -1
+},
+{
+"name": "Street lamp",
+"kind": "empty",
+"pos": [
+-8.7,
+0.15,
+-19.0
+],
+"role": "lamp",
+"data": [
+1.0
+],
+"route": -1
+},
+{
+"name": "Street lamp",
+"kind": "empty",
+"pos": [
+8.7,
+0.15,
+-8.0
+],
+"role": "lamp",
+"data": [
+-1.0
+],
+"route": -1
+},
+{
+"name": "Street lamp",
+"kind": "empty",
+"pos": [
+-8.7,
+0.15,
+3.0
+],
+"role": "lamp",
+"data": [
+1.0
+],
+"route": -1
+},
+{
+"name": "Street lamp",
+"kind": "empty",
+"pos": [
+8.7,
+0.15,
+14.0
+],
+"role": "lamp",
+"data": [
+-1.0
+],
+"route": -1
+},
+{
+"name": "Street lamp",
+"kind": "empty",
+"pos": [
+-8.7,
+0.15,
+25.0
+],
+"role": "lamp",
+"data": [
+1.0
+],
+"route": -1
+},
+{
+"name": "Street lamp",
+"kind": "empty",
+"pos": [
+8.7,
+0.15,
+36.0
+],
+"role": "lamp",
+"data": [
+-1.0
+],
+"route": -1
+},
+{
+"name": "Street lamp",
+"kind": "empty",
+"pos": [
+-8.7,
+0.15,
+47.0
+],
+"role": "lamp",
+"data": [
+1.0
+],
+"route": -1
+},
+{
+"name": "Street lamp",
+"kind": "empty",
+"pos": [
+8.7,
+0.15,
+58.0
+],
+"role": "lamp",
+"data": [
+-1.0
+],
+"route": -1
+},
+{
+"name": "Street lamp",
+"kind": "empty",
+"pos": [
+-8.7,
+0.15,
+69.0
+],
+"role": "lamp",
+"data": [
+1.0
+],
+"route": -1
+},
+{
+"name": "Street lamp",
+"kind": "empty",
+"pos": [
+8.7,
+0.15,
+80.0
+],
+"role": "lamp",
+"data": [
+-1.0
+],
+"route": -1
+},
+{
+"name": "Street lamp",
+"kind": "empty",
+"pos": [
+-8.7,
+0.15,
+91.0
+],
+"role": "lamp",
+"data": [
+1.0
+],
+"route": -1
+},
+{
+"name": "Street lamp",
+"kind": "empty",
+"pos": [
+8.7,
+0.15,
+102.0
+],
+"role": "lamp",
+"data": [
+-1.0
+],
+"route": -1
+},
+{
+"name": "Street lamp",
+"kind": "empty",
+"pos": [
+-8.7,
+0.15,
+113.0
+],
+"role": "lamp",
+"data": [
+1.0
+],
+"route": -1
+},
+{
+"name": "Street lamp",
+"kind": "empty",
+"pos": [
+8.7,
+0.15,
+124.0
+],
+"role": "lamp",
+"data": [
+-1.0
+],
+"route": -1
+},
+{
+"name": "Street lamp",
+"kind": "empty",
+"pos": [
+-8.7,
+0.15,
+135.0
+],
+"role": "lamp",
+"data": [
+1.0
+],
+"route": -1
+},
+{
+"name": "Street lamp",
+"kind": "empty",
+"pos": [
+8.7,
+0.15,
+168.0
+],
+"role": "lamp",
+"data": [
+-1.0
+],
+"route": -1
+},
+{
+"name": "Street lamp",
+"kind": "empty",
+"pos": [
+-8.7,
+0.15,
+179.0
+],
+"role": "lamp",
+"data": [
+1.0
+],
+"route": -1
+},
+{
+"name": "Street lamp",
+"kind": "empty",
+"pos": [
+8.7,
+0.15,
+190.0
+],
+"role": "lamp",
+"data": [
+-1.0
+],
+"route": -1
+},
+{
+"name": "Street lamp",
+"kind": "empty",
+"pos": [
+-8.7,
+0.15,
+201.0
+],
+"role": "lamp",
+"data": [
+1.0
+],
+"route": -1
+},
+{
+"name": "Street lamp",
+"kind": "empty",
+"pos": [
+8.7,
+0.15,
+212.0
+],
+"role": "lamp",
+"data": [
+-1.0
+],
+"route": -1
+},
+{
+"name": "Street lamp",
+"kind": "empty",
+"pos": [
+-8.7,
+0.15,
+223.0
+],
+"role": "lamp",
+"data": [
+1.0
+],
+"route": -1
+},
+{
+"name": "Street lamp",
+"kind": "empty",
+"pos": [
+8.7,
+0.15,
+256.0
+],
+"role": "lamp",
+"data": [
+-1.0
+],
+"route": -1
+},
+{
+"name": "Street lamp",
+"kind": "empty",
+"pos": [
+-8.7,
+0.15,
+267.0
+],
+"role": "lamp",
+"data": [
+1.0
+],
+"route": -1
+},
+{
+"name": "Street lamp",
+"kind": "empty",
+"pos": [
+8.7,
+0.15,
+278.0
+],
+"role": "lamp",
+"data": [
+-1.0
+],
+"route": -1
+},
+{
+"name": "Street lamp",
+"kind": "empty",
+"pos": [
+-8.7,
+0.15,
+289.0
+],
+"role": "lamp",
+"data": [
+1.0
+],
+"route": -1
+},
+{
+"name": "Street lamp",
+"kind": "empty",
+"pos": [
+8.7,
+0.15,
+300.0
+],
+"role": "lamp",
+"data": [
+-1.0
+],
+"route": -1
+},
+{
+"name": "Street lamp",
+"kind": "empty",
+"pos": [
+-8.7,
+0.15,
+311.0
+],
+"role": "lamp",
+"data": [
+1.0
+],
+"route": -1
+},
+{
+"name": "Street lamp",
+"kind": "empty",
+"pos": [
+8.7,
+0.15,
+322.0
+],
+"role": "lamp",
+"data": [
+-1.0
+],
+"route": -1
+},
+{
+"name": "Street lamp",
+"kind": "empty",
+"pos": [
+-8.7,
+0.15,
+333.0
+],
+"role": "lamp",
+"data": [
+1.0
+],
+"route": -1
+},
+{
+"name": "Tree pit",
+"kind": "box",
+"pos": [
+14.4,
+0.2,
+-24.0
+],
+"size": [
+2.0,
+0.14,
+2.0
+],
+"mat": "concrete",
+"col": "none",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "Tree1",
+"pos": [
+14.4,
+0.15,
+-24.0
+],
+"size": [
+3.0,
+8.575,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "Tree3",
+"pos": [
+-14.4,
+0.15,
+-17.0
+],
+"size": [
+3.0,
+9.0,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree pit",
+"kind": "box",
+"pos": [
+14.4,
+0.2,
+-9.0
+],
+"size": [
+2.0,
+0.14,
+2.0
+],
+"mat": "concrete",
+"col": "none",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "Tree2",
+"pos": [
+14.4,
+0.15,
+-9.0
+],
+"size": [
+3.0,
+9.17,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "Tree1",
+"pos": [
+-14.4,
+0.15,
+-2.0
+],
+"size": [
+3.0,
+9.0,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree pit",
+"kind": "box",
+"pos": [
+14.4,
+0.2,
+6.0
+],
+"size": [
+2.0,
+0.14,
+2.0
+],
+"mat": "concrete",
+"col": "none",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "Tree1",
+"pos": [
+14.4,
+0.15,
+6.0
+],
+"size": [
+3.0,
+10.271,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "Tree1",
+"pos": [
+-14.4,
+0.15,
+13.0
+],
+"size": [
+3.0,
+9.0,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree pit",
+"kind": "box",
+"pos": [
+14.4,
+0.2,
+21.0
+],
+"size": [
+2.0,
+0.14,
+2.0
+],
+"mat": "concrete",
+"col": "none",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "Tree1",
+"pos": [
+14.4,
+0.15,
+21.0
+],
+"size": [
+3.0,
+8.781,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "Tree2",
+"pos": [
+-14.4,
+0.15,
+28.0
+],
+"size": [
+3.0,
+9.0,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree pit",
+"kind": "box",
+"pos": [
+14.4,
+0.2,
+36.0
+],
+"size": [
+2.0,
+0.14,
+2.0
+],
+"mat": "concrete",
+"col": "none",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "Tree1",
+"pos": [
+14.4,
+0.15,
+36.0
+],
+"size": [
+3.0,
+10.184,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "PineTreeTall",
+"pos": [
+-14.4,
+0.15,
+43.0
+],
+"size": [
+3.0,
+9.0,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree pit",
+"kind": "box",
+"pos": [
+14.4,
+0.2,
+51.0
+],
+"size": [
+2.0,
+0.14,
+2.0
+],
+"mat": "concrete",
+"col": "none",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "Tree2",
+"pos": [
+14.4,
+0.15,
+51.0
+],
+"size": [
+3.0,
+9.848,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "Tree3",
+"pos": [
+-14.4,
+0.15,
+58.0
+],
+"size": [
+3.0,
+9.0,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree pit",
+"kind": "box",
+"pos": [
+14.4,
+0.2,
+81.0
+],
+"size": [
+2.0,
+0.14,
+2.0
+],
+"mat": "concrete",
+"col": "none",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "Tree1",
+"pos": [
+14.4,
+0.15,
+81.0
+],
+"size": [
+3.0,
+10.776,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "Tree2",
+"pos": [
+-14.4,
+0.15,
+88.0
+],
+"size": [
+3.0,
+9.0,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree pit",
+"kind": "box",
+"pos": [
+14.4,
+0.2,
+96.0
+],
+"size": [
+2.0,
+0.14,
+2.0
+],
+"mat": "concrete",
+"col": "none",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "PineTreeTall",
+"pos": [
+14.4,
+0.15,
+96.0
+],
+"size": [
+3.0,
+9.521,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "Tree2",
+"pos": [
+-14.4,
+0.15,
+103.0
+],
+"size": [
+3.0,
+9.0,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree pit",
+"kind": "box",
+"pos": [
+14.4,
+0.2,
+111.0
+],
+"size": [
+2.0,
+0.14,
+2.0
+],
+"mat": "concrete",
+"col": "none",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "Tree2",
+"pos": [
+14.4,
+0.15,
+111.0
+],
+"size": [
+3.0,
+11.372,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "Tree3",
+"pos": [
+-14.4,
+0.15,
+118.0
+],
+"size": [
+3.0,
+9.0,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree pit",
+"kind": "box",
+"pos": [
+14.4,
+0.2,
+126.0
+],
+"size": [
+2.0,
+0.14,
+2.0
+],
+"mat": "concrete",
+"col": "none",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "Tree1",
+"pos": [
+14.4,
+0.15,
+126.0
+],
+"size": [
+3.0,
+8.778,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "Tree1",
+"pos": [
+-14.4,
+0.15,
+133.0
+],
+"size": [
+3.0,
+9.0,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree pit",
+"kind": "box",
+"pos": [
+14.4,
+0.2,
+246.0
+],
+"size": [
+2.0,
+0.14,
+2.0
+],
+"mat": "concrete",
+"col": "none",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "Tree3",
+"pos": [
+14.4,
+0.15,
+246.0
+],
+"size": [
+3.0,
+11.042,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "Tree3",
+"pos": [
+-14.4,
+0.15,
+253.0
+],
+"size": [
+3.0,
+9.0,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree pit",
+"kind": "box",
+"pos": [
+14.4,
+0.2,
+261.0
+],
+"size": [
+2.0,
+0.14,
+2.0
+],
+"mat": "concrete",
+"col": "none",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "Tree1",
+"pos": [
+14.4,
+0.15,
+261.0
+],
+"size": [
+3.0,
+10.689,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "Tree1",
+"pos": [
+-14.4,
+0.15,
+268.0
+],
+"size": [
+3.0,
+9.0,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree pit",
+"kind": "box",
+"pos": [
+14.4,
+0.2,
+276.0
+],
+"size": [
+2.0,
+0.14,
+2.0
+],
+"mat": "concrete",
+"col": "none",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "PineTreeTall",
+"pos": [
+14.4,
+0.15,
+276.0
+],
+"size": [
+3.0,
+8.736,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "Tree3",
+"pos": [
+-14.4,
+0.15,
+283.0
+],
+"size": [
+3.0,
+9.0,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree pit",
+"kind": "box",
+"pos": [
+14.4,
+0.2,
+291.0
+],
+"size": [
+2.0,
+0.14,
+2.0
+],
+"mat": "concrete",
+"col": "none",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "Tree3",
+"pos": [
+14.4,
+0.15,
+291.0
+],
+"size": [
+3.0,
+10.232,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "Tree1",
+"pos": [
+-14.4,
+0.15,
+298.0
+],
+"size": [
+3.0,
+9.0,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree pit",
+"kind": "box",
+"pos": [
+14.4,
+0.2,
+306.0
+],
+"size": [
+2.0,
+0.14,
+2.0
+],
+"mat": "concrete",
+"col": "none",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "Tree1",
+"pos": [
+14.4,
+0.15,
+306.0
+],
+"size": [
+3.0,
+10.484,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "Tree3",
+"pos": [
+-14.4,
+0.15,
+313.0
+],
+"size": [
+3.0,
+9.0,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree pit",
+"kind": "box",
+"pos": [
+14.4,
+0.2,
+321.0
+],
+"size": [
+2.0,
+0.14,
+2.0
+],
+"mat": "concrete",
+"col": "none",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "Tree1",
+"pos": [
+14.4,
+0.15,
+321.0
+],
+"size": [
+3.0,
+11.066,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "Tree1",
+"pos": [
+-14.4,
+0.15,
+328.0
+],
+"size": [
+3.0,
+9.0,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree pit",
+"kind": "box",
+"pos": [
+14.4,
+0.2,
+336.0
+],
+"size": [
+2.0,
+0.14,
+2.0
+],
+"mat": "concrete",
+"col": "none",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "PineTreeTall",
+"pos": [
+14.4,
+0.15,
+336.0
+],
+"size": [
+3.0,
+9.334,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Tree",
+"kind": "model",
+"model": "Tree3",
+"pos": [
+-14.4,
+0.15,
+343.0
+],
+"size": [
+3.0,
+9.0,
+3.0
+],
+"fit": "h",
+"yaw": 0,
+"col": "trunk",
+"route": -1
+},
+{
+"name": "Traffic signal",
+"kind": "empty",
+"pos": [
+8.7,
+0.15,
+59.0
+],
+"role": "tlight",
+"data": [
+0.0,
+-1.0,
+0.0,
+7.5
+],
+"route": -1
+},
+{
+"name": "Traffic signal",
+"kind": "empty",
+"pos": [
+-8.7,
+0.15,
+81.0
+],
+"role": "tlight",
+"data": [
+0.0,
+1.0,
+0.0,
+7.5
+],
+"route": -1
+},
+{
+"name": "Traffic signal",
+"kind": "empty",
+"pos": [
+-14.5,
+0.15,
+62.5
+],
+"role": "tlight",
+"data": [
+1.0,
+0.0,
+1.0,
+5.0
+],
+"route": -1
+},
+{
+"name": "Traffic signal",
+"kind": "empty",
+"pos": [
+14.5,
+0.15,
+77.5
+],
+"role": "tlight",
+"data": [
+1.0,
+0.0,
+-1.0,
+5.0
+],
+"route": -1
+},
+{
+"name": "Pedestrian signal",
+"kind": "empty",
+"pos": [
+13.6,
+0.15,
+63.2
+],
+"role": "light",
+"data": [
+1.0
+],
+"route": -1
+},
+{
+"name": "Pedestrian signal",
+"kind": "empty",
+"pos": [
+-13.6,
+0.15,
+63.2
+],
+"role": "light",
+"data": [
+1.0
+],
+"route": -1
+},
+{
+"name": "Pedestrian signal",
+"kind": "empty",
+"pos": [
+13.6,
+0.15,
+76.8
+],
+"role": "light",
+"data": [
+1.0
+],
+"route": -1
+},
+{
+"name": "Pedestrian signal",
+"kind": "empty",
+"pos": [
+-13.6,
+0.15,
+76.8
+],
+"role": "light",
+"data": [
+1.0
+],
+"route": -1
+},
+{
+"name": "Traffic signal",
+"kind": "empty",
+"pos": [
+8.7,
+0.15,
+139.0
+],
+"role": "tlight",
+"data": [
+0.0,
+-1.0,
+0.0,
+7.5
+],
+"route": -1
+},
+{
+"name": "Traffic signal",
+"kind": "empty",
+"pos": [
+-8.7,
+0.15,
+161.0
+],
+"role": "tlight",
+"data": [
+0.0,
+1.0,
+0.0,
+7.5
+],
+"route": -1
+},
+{
+"name": "Traffic signal",
+"kind": "empty",
+"pos": [
+-14.5,
+0.15,
+142.5
+],
+"role": "tlight",
+"data": [
+1.0,
+0.0,
+1.0,
+5.0
+],
+"route": -1
+},
+{
+"name": "Traffic signal",
+"kind": "empty",
+"pos": [
+14.5,
+0.15,
+157.5
+],
+"role": "tlight",
+"data": [
+1.0,
+0.0,
+-1.0,
+5.0
+],
+"route": -1
+},
+{
+"name": "Pedestrian signal",
+"kind": "empty",
+"pos": [
+13.6,
+0.15,
+143.2
+],
+"role": "light",
+"data": [
+1.0
+],
+"route": -1
+},
+{
+"name": "Pedestrian signal",
+"kind": "empty",
+"pos": [
+-13.6,
+0.15,
+143.2
+],
+"role": "light",
+"data": [
+1.0
+],
+"route": -1
+},
+{
+"name": "Pedestrian signal",
+"kind": "empty",
+"pos": [
+13.6,
+0.15,
+156.8
+],
+"role": "light",
+"data": [
+1.0
+],
+"route": -1
+},
+{
+"name": "Pedestrian signal",
+"kind": "empty",
+"pos": [
+-13.6,
+0.15,
+156.8
+],
+"role": "light",
+"data": [
+1.0
+],
+"route": -1
+},
+{
+"name": "Traffic signal",
+"kind": "empty",
+"pos": [
+8.7,
+0.15,
+219.0
+],
+"role": "tlight",
+"data": [
+0.0,
+-1.0,
+0.0,
+7.5
+],
+"route": -1
+},
+{
+"name": "Traffic signal",
+"kind": "empty",
+"pos": [
+-8.7,
+0.15,
+241.0
+],
+"role": "tlight",
+"data": [
+0.0,
+1.0,
+0.0,
+7.5
+],
+"route": -1
+},
+{
+"name": "Traffic signal",
+"kind": "empty",
+"pos": [
+-14.5,
+0.15,
+222.5
+],
+"role": "tlight",
+"data": [
+1.0,
+0.0,
+1.0,
+5.0
+],
+"route": -1
+},
+{
+"name": "Traffic signal",
+"kind": "empty",
+"pos": [
+14.5,
+0.15,
+237.5
+],
+"role": "tlight",
+"data": [
+1.0,
+0.0,
+-1.0,
+5.0
+],
+"route": -1
+},
+{
+"name": "Pedestrian signal",
+"kind": "empty",
+"pos": [
+13.6,
+0.15,
+223.2
+],
+"role": "light",
+"data": [
+1.0
+],
+"route": -1
+},
+{
+"name": "Pedestrian signal",
+"kind": "empty",
+"pos": [
+-13.6,
+0.15,
+223.2
+],
+"role": "light",
+"data": [
+1.0
+],
+"route": -1
+},
+{
+"name": "Pedestrian signal",
+"kind": "empty",
+"pos": [
+13.6,
+0.15,
+236.8
+],
+"role": "light",
+"data": [
+1.0
+],
+"route": -1
+},
+{
+"name": "Pedestrian signal",
+"kind": "empty",
+"pos": [
+-13.6,
+0.15,
+236.8
+],
+"role": "light",
+"data": [
+1.0
+],
+"route": -1
+},
+{
+"name": "Bus stop roof",
+"kind": "box",
+"pos": [
+13.0,
+2.775,
+108.0
+],
+"size": [
+4.0,
+0.15,
+8.0
+],
+"mat": "glass",
+"col": "box",
+"route": -1
+},
+{
+"name": "Bus stop post",
+"kind": "box",
+"pos": [
+11.1,
+1.4,
+104.2
+],
+"size": [
+0.1,
+2.6,
+0.1
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Bus stop post",
+"kind": "box",
+"pos": [
+11.1,
+1.4,
+111.8
+],
+"size": [
+0.1,
+2.6,
+0.1
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Bus stop post",
+"kind": "box",
+"pos": [
+14.9,
+1.4,
+104.2
+],
+"size": [
+0.1,
+2.6,
+0.1
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Bus stop post",
+"kind": "box",
+"pos": [
+14.9,
+1.4,
+111.8
+],
+"size": [
+0.1,
+2.6,
+0.1
+],
+"mat": "metal",
+"col": "box",
+"route": -1
+},
+{
+"name": "Bus stop back",
+"kind": "box",
+"pos": [
+14.9,
+1.55,
+108.0
+],
+"size": [
+0.1,
+2.1,
+7.6
+],
+"mat": "glass",
+"col": "box",
+"route": -1
+},
+{
+"name": "Bus stop bench",
+"kind": "box",
+"pos": [
+14.2,
+0.6,
+108.0
+],
+"size": [
+0.6,
+0.12,
+4.0
+],
+"mat": "wood",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Kiosk",
+"kind": "box",
+"pos": [
+13.6,
+1.45,
+40.0
+],
+"size": [
+2.4,
+2.6,
+3.2
+],
+"mat": "container_red",
+"col": "box",
+"route": -1
+},
+{
+"name": "Kiosk sign",
+"kind": "box",
+"pos": [
+12.39,
+1.9,
+40.0
+],
+"size": [
+0.02,
+1.4,
+2.8
+],
+"mat": "shop_market",
+"col": "none",
+"route": -1
+},
+{
+"name": "Cafe table",
+"kind": "cyl",
+"pos": [
+12.6,
+0.53,
+17.0
+],
+"size": [
+0.8,
+0.76,
+0.8
+],
+"mat": "white",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Cafe umbrella",
+"kind": "cyl",
+"pos": [
+12.6,
+2.0,
+17.0
+],
+"size": [
+2.2,
+0.12,
+2.2
+],
+"mat": "awning",
+"col": "none",
+"route": -1
+},
+{
+"name": "Umbrella pole",
+"kind": "cyl",
+"pos": [
+12.6,
+1.2,
+17.0
+],
+"size": [
+0.05,
+2.1,
+0.05
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Cafe table",
+"kind": "cyl",
+"pos": [
+12.6,
+0.53,
+20.5
+],
+"size": [
+0.8,
+0.76,
+0.8
+],
+"mat": "white",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Cafe umbrella",
+"kind": "cyl",
+"pos": [
+12.6,
+2.0,
+20.5
+],
+"size": [
+2.2,
+0.12,
+2.2
+],
+"mat": "awning",
+"col": "none",
+"route": -1
+},
+{
+"name": "Umbrella pole",
+"kind": "cyl",
+"pos": [
+12.6,
+1.2,
+20.5
+],
+"size": [
+0.05,
+2.1,
+0.05
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Cafe table",
+"kind": "cyl",
+"pos": [
+12.6,
+0.53,
+24.0
+],
+"size": [
+0.8,
+0.76,
+0.8
+],
+"mat": "white",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Cafe umbrella",
+"kind": "cyl",
+"pos": [
+12.6,
+2.0,
+24.0
+],
+"size": [
+2.2,
+0.12,
+2.2
+],
+"mat": "awning",
+"col": "none",
+"route": -1
+},
+{
+"name": "Umbrella pole",
+"kind": "cyl",
+"pos": [
+12.6,
+1.2,
+24.0
+],
+"size": [
+0.05,
+2.1,
+0.05
+],
+"mat": "metal",
+"col": "none",
+"route": -1
+},
+{
+"name": "Bench",
+"kind": "box",
+"pos": [
+14.5,
+0.6,
+55.0
+],
+"size": [
+0.6,
+0.1,
+2.0
+],
+"mat": "wood",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Bench back",
+"kind": "box",
+"pos": [
+14.8,
+0.95,
+55.0
+],
+"size": [
+0.08,
+0.5,
+2.0
+],
+"mat": "wood",
+"col": "box",
+"route": -1
+},
+{
+"name": "Bin",
+"kind": "cyl",
+"pos": [
+14.5,
+0.6,
+56.8
+],
+"size": [
+0.5,
+0.9,
+0.5
+],
+"mat": "bin",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Bench",
+"kind": "box",
+"pos": [
+14.5,
+0.6,
+92.0
+],
+"size": [
+0.6,
+0.1,
+2.0
+],
+"mat": "wood",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Bench back",
+"kind": "box",
+"pos": [
+14.8,
+0.95,
+92.0
+],
+"size": [
+0.08,
+0.5,
+2.0
+],
+"mat": "wood",
+"col": "box",
+"route": -1
+},
+{
+"name": "Bin",
+"kind": "cyl",
+"pos": [
+14.5,
+0.6,
+93.8
+],
+"size": [
+0.5,
+0.9,
+0.5
+],
+"mat": "bin",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Bench",
+"kind": "box",
+"pos": [
+14.5,
+0.6,
+130.0
+],
+"size": [
+0.6,
+0.1,
+2.0
+],
+"mat": "wood",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Bench back",
+"kind": "box",
+"pos": [
+14.8,
+0.95,
+130.0
+],
+"size": [
+0.08,
+0.5,
+2.0
+],
+"mat": "wood",
+"col": "box",
+"route": -1
+},
+{
+"name": "Bin",
+"kind": "cyl",
+"pos": [
+14.5,
+0.6,
+131.8
+],
+"size": [
+0.5,
+0.9,
+0.5
+],
+"mat": "bin",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Bench",
+"kind": "box",
+"pos": [
+14.5,
+0.6,
+248.0
+],
+"size": [
+0.6,
+0.1,
+2.0
+],
+"mat": "wood",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Bench back",
+"kind": "box",
+"pos": [
+14.8,
+0.95,
+248.0
+],
+"size": [
+0.08,
+0.5,
+2.0
+],
+"mat": "wood",
+"col": "box",
+"route": -1
+},
+{
+"name": "Bin",
+"kind": "cyl",
+"pos": [
+14.5,
+0.6,
+249.8
+],
+"size": [
+0.5,
+0.9,
+0.5
+],
+"mat": "bin",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Electric box",
+"kind": "box",
+"pos": [
+12.2,
+0.85,
+58.0
+],
+"size": [
+0.9,
+1.4,
+0.6
+],
+"mat": "metal",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Road works barrier",
+"kind": "box",
+"pos": [
+11.5,
+0.65,
+118.0
+],
+"size": [
+3.2,
+1.0,
+0.25
+],
+"mat": "hazard",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Road works barrier",
+"kind": "box",
+"pos": [
+11.5,
+0.65,
+121.5
+],
+"size": [
+3.2,
+1.0,
+0.25
+],
+"mat": "hazard",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Traffic cone",
+"kind": "model",
+"model": "TrafficCone",
+"pos": [
+9.5,
+0.15,
+116.0
+],
+"size": [
+0.5,
+0.75,
+0.5
+],
+"fit": "h",
+"yaw": 0,
+"col": "bounds",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Traffic cone",
+"kind": "model",
+"model": "TrafficCone",
+"pos": [
+13.0,
+0.15,
+119.5
+],
+"size": [
+0.5,
+0.75,
+0.5
+],
+"fit": "h",
+"yaw": 0,
+"col": "bounds",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Traffic cone",
+"kind": "model",
+"model": "TrafficCone",
+"pos": [
+9.5,
+0.15,
+123.0
+],
+"size": [
+0.5,
+0.75,
+0.5
+],
+"fit": "h",
+"yaw": 0,
+"col": "bounds",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Traffic cone",
+"kind": "model",
+"model": "TrafficCone",
+"pos": [
+13.0,
+0.15,
+126.0
+],
+"size": [
+0.5,
+0.75,
+0.5
+],
+"fit": "h",
+"yaw": 0,
+"col": "bounds",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Road works pit",
+"kind": "box",
+"pos": [
+11.5,
+0.15,
+120.0
+],
+"size": [
+3.0,
+0.04,
+2.0
+],
+"mat": "sand",
+"col": "none",
+"route": -1
+},
+{
+"name": "Parked car",
+"kind": "model",
+"model": "NormalCar1",
+"pos": [
+10.6,
+0.15,
+31.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"yaw": 180,
+"col": "bounds",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Parked car",
+"kind": "model",
+"model": "SUV",
+"pos": [
+10.6,
+0.15,
+86.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"yaw": 0,
+"col": "bounds",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Parked car",
+"kind": "model",
+"model": "NormalCar2",
+"pos": [
+10.6,
+0.15,
+136.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"yaw": 180,
+"col": "bounds",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Parked car",
+"kind": "model",
+"model": "Taxi",
+"pos": [
+10.6,
+0.15,
+290.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"yaw": 0,
+"col": "bounds",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Dumpster",
+"kind": "box",
+"pos": [
+36.0,
+0.8,
+30.0
+],
+"size": [
+1.8,
+1.3,
+2.6
+],
+"mat": "container_blue",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Dumpster",
+"kind": "box",
+"pos": [
+36.0,
+0.8,
+120.0
+],
+"size": [
+1.8,
+1.3,
+2.6
+],
+"mat": "container_blue",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "Dumpster",
+"kind": "box",
+"pos": [
+36.0,
+0.8,
+255.0
+],
+"size": [
+1.8,
+1.3,
+2.6
+],
+"mat": "container_blue",
+"col": "box",
+"role": "obstacle",
+"route": -1
+},
+{
+"name": "World bound",
+"kind": "box",
+"pos": [
+-150.0,
+20.0,
+135.0
+],
+"size": [
+2.0,
+40.0,
+470.0
+],
+"mat": "none",
+"col": "box",
+"role": "bounds",
+"route": -1
+},
+{
+"name": "World bound",
+"kind": "box",
+"pos": [
+170.0,
+20.0,
+135.0
+],
+"size": [
+2.0,
+40.0,
+470.0
+],
+"mat": "none",
+"col": "box",
+"role": "bounds",
+"route": -1
+},
+{
+"name": "World bound",
+"kind": "box",
+"pos": [
+10.0,
+20.0,
+-95.0
+],
+"size": [
+330.0,
+40.0,
+2.0
+],
+"mat": "none",
+"col": "box",
+"role": "bounds",
+"route": -1
+},
+{
+"name": "World bound",
+"kind": "box",
+"pos": [
+10.0,
+20.0,
+365.0
+],
+"size": [
+330.0,
+40.0,
+2.0
+],
+"mat": "none",
+"col": "box",
+"role": "bounds",
+"route": -1
+},
+{
+"name": "Car northbound",
+"kind": "model",
+"model": "SUV",
+"pos": [
+2.0,
+0.0,
+-85.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+2.0,
+-85.0,
+2.0,
+355.0,
+11.688,
+0.0,
+0.0
+],
+"route": -1
+},
+{
+"name": "Car northbound",
+"kind": "model",
+"model": "SportsCar",
+"pos": [
+2.0,
+0.0,
+-85.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+2.0,
+-85.0,
+2.0,
+355.0,
+12.408,
+0.25,
+0.0
+],
+"route": -1
+},
+{
+"name": "Car northbound",
+"kind": "model",
+"model": "NormalCar2",
+"pos": [
+2.0,
+0.0,
+-85.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+2.0,
+-85.0,
+2.0,
+355.0,
+12.262,
+0.5,
+0.0
+],
+"route": -1
+},
+{
+"name": "Car northbound",
+"kind": "model",
+"model": "SUV",
+"pos": [
+2.0,
+0.0,
+-85.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+2.0,
+-85.0,
+2.0,
+355.0,
+12.082,
+0.75,
+0.0
+],
+"route": -1
+},
+{
+"name": "Car northbound",
+"kind": "model",
+"model": "SportsCar",
+"pos": [
+6.0,
+0.0,
+-85.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+6.0,
+-85.0,
+6.0,
+355.0,
+11.192,
+0.0,
+0.0
+],
+"route": -1
+},
+{
+"name": "Car northbound",
+"kind": "model",
+"model": "Cop",
+"pos": [
+6.0,
+0.0,
+-85.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+6.0,
+-85.0,
+6.0,
+355.0,
+11.448,
+0.25,
+0.0
+],
+"route": -1
+},
+{
+"name": "Car northbound",
+"kind": "model",
+"model": "SUV",
+"pos": [
+6.0,
+0.0,
+-85.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+6.0,
+-85.0,
+6.0,
+355.0,
+11.327,
+0.5,
+0.0
+],
+"route": -1
+},
+{
+"name": "Car northbound",
+"kind": "model",
+"model": "Taxi",
+"pos": [
+6.0,
+0.0,
+-85.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+6.0,
+-85.0,
+6.0,
+355.0,
+12.823,
+0.75,
+0.0
+],
+"route": -1
+},
+{
+"name": "Car southbound",
+"kind": "model",
+"model": "NormalCar1",
+"pos": [
+-2.0,
+0.0,
+355.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+-2.0,
+355.0,
+-2.0,
+-85.0,
+11.35,
+0.0,
+0.0
+],
+"route": -1
+},
+{
+"name": "Car southbound",
+"kind": "model",
+"model": "NormalCar1",
+"pos": [
+-2.0,
+0.0,
+355.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+-2.0,
+355.0,
+-2.0,
+-85.0,
+12.732,
+0.25,
+0.0
+],
+"route": -1
+},
+{
+"name": "Car southbound",
+"kind": "model",
+"model": "Cop",
+"pos": [
+-2.0,
+0.0,
+355.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+-2.0,
+355.0,
+-2.0,
+-85.0,
+11.443,
+0.5,
+0.0
+],
+"route": -1
+},
+{
+"name": "Car southbound",
+"kind": "model",
+"model": "SportsCar",
+"pos": [
+-2.0,
+0.0,
+355.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+-2.0,
+355.0,
+-2.0,
+-85.0,
+12.992,
+0.75,
+0.0
+],
+"route": -1
+},
+{
+"name": "Car southbound",
+"kind": "model",
+"model": "Taxi",
+"pos": [
+-6.0,
+0.0,
+355.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+-6.0,
+355.0,
+-6.0,
+-85.0,
+11.31,
+0.0,
+0.0
+],
+"route": -1
+},
+{
+"name": "Car southbound",
+"kind": "model",
+"model": "NormalCar1",
+"pos": [
+-6.0,
+0.0,
+355.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+-6.0,
+355.0,
+-6.0,
+-85.0,
+11.75,
+0.25,
+0.0
+],
+"route": -1
+},
+{
+"name": "Car southbound",
+"kind": "model",
+"model": "NormalCar1",
+"pos": [
+-6.0,
+0.0,
+355.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+-6.0,
+355.0,
+-6.0,
+-85.0,
+11.143,
+0.5,
+0.0
+],
+"route": -1
+},
+{
+"name": "Car southbound",
+"kind": "model",
+"model": "SUV",
+"pos": [
+-6.0,
+0.0,
+355.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+-6.0,
+355.0,
+-6.0,
+-85.0,
+11.392,
+0.75,
+0.0
+],
+"route": -1
+},
+{
+"name": "Car eastbound",
+"kind": "model",
+"model": "SUV",
+"pos": [
+-135.0,
+0.0,
+67.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+-135.0,
+67.0,
+155.0,
+67.0,
+11.094,
+0.0,
+1.0
+],
+"route": -1
+},
+{
+"name": "Car eastbound",
+"kind": "model",
+"model": "Cop",
+"pos": [
+-135.0,
+0.0,
+67.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+-135.0,
+67.0,
+155.0,
+67.0,
+11.955,
+0.333,
+1.0
+],
+"route": -1
+},
+{
+"name": "Car eastbound",
+"kind": "model",
+"model": "Cop",
+"pos": [
+-135.0,
+0.0,
+67.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+-135.0,
+67.0,
+155.0,
+67.0,
+10.669,
+0.667,
+1.0
+],
+"route": -1
+},
+{
+"name": "Car westbound",
+"kind": "model",
+"model": "SUV",
+"pos": [
+155.0,
+0.0,
+73.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+155.0,
+73.0,
+-135.0,
+73.0,
+11.023,
+0.0,
+1.0
+],
+"route": -1
+},
+{
+"name": "Car westbound",
+"kind": "model",
+"model": "NormalCar2",
+"pos": [
+155.0,
+0.0,
+73.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+155.0,
+73.0,
+-135.0,
+73.0,
+11.614,
+0.333,
+1.0
+],
+"route": -1
+},
+{
+"name": "Car westbound",
+"kind": "model",
+"model": "NormalCar2",
+"pos": [
+155.0,
+0.0,
+73.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+155.0,
+73.0,
+-135.0,
+73.0,
+10.167,
+0.667,
+1.0
+],
+"route": -1
+},
+{
+"name": "Car eastbound",
+"kind": "model",
+"model": "SUV",
+"pos": [
+-135.0,
+0.0,
+147.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+-135.0,
+147.0,
+155.0,
+147.0,
+11.701,
+0.0,
+1.0
+],
+"route": -1
+},
+{
+"name": "Car eastbound",
+"kind": "model",
+"model": "Cop",
+"pos": [
+-135.0,
+0.0,
+147.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+-135.0,
+147.0,
+155.0,
+147.0,
+11.231,
+0.333,
+1.0
+],
+"route": -1
+},
+{
+"name": "Car eastbound",
+"kind": "model",
+"model": "Cop",
+"pos": [
+-135.0,
+0.0,
+147.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+-135.0,
+147.0,
+155.0,
+147.0,
+10.716,
+0.667,
+1.0
+],
+"route": -1
+},
+{
+"name": "Car westbound",
+"kind": "model",
+"model": "NormalCar1",
+"pos": [
+155.0,
+0.0,
+153.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+155.0,
+153.0,
+-135.0,
+153.0,
+11.07,
+0.0,
+1.0
+],
+"route": -1
+},
+{
+"name": "Car westbound",
+"kind": "model",
+"model": "SUV",
+"pos": [
+155.0,
+0.0,
+153.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+155.0,
+153.0,
+-135.0,
+153.0,
+11.866,
+0.333,
+1.0
+],
+"route": -1
+},
+{
+"name": "Car westbound",
+"kind": "model",
+"model": "NormalCar1",
+"pos": [
+155.0,
+0.0,
+153.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+155.0,
+153.0,
+-135.0,
+153.0,
+11.433,
+0.667,
+1.0
+],
+"route": -1
+},
+{
+"name": "Car eastbound",
+"kind": "model",
+"model": "NormalCar2",
+"pos": [
+-135.0,
+0.0,
+227.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+-135.0,
+227.0,
+155.0,
+227.0,
+11.436,
+0.0,
+1.0
+],
+"route": -1
+},
+{
+"name": "Car eastbound",
+"kind": "model",
+"model": "SUV",
+"pos": [
+-135.0,
+0.0,
+227.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+-135.0,
+227.0,
+155.0,
+227.0,
+11.602,
+0.333,
+1.0
+],
+"route": -1
+},
+{
+"name": "Car eastbound",
+"kind": "model",
+"model": "Taxi",
+"pos": [
+-135.0,
+0.0,
+227.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+-135.0,
+227.0,
+155.0,
+227.0,
+10.068,
+0.667,
+1.0
+],
+"route": -1
+},
+{
+"name": "Car westbound",
+"kind": "model",
+"model": "Cop",
+"pos": [
+155.0,
+0.0,
+233.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+155.0,
+233.0,
+-135.0,
+233.0,
+10.18,
+0.0,
+1.0
+],
+"route": -1
+},
+{
+"name": "Car westbound",
+"kind": "model",
+"model": "NormalCar1",
+"pos": [
+155.0,
+0.0,
+233.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+155.0,
+233.0,
+-135.0,
+233.0,
+12.089,
+0.333,
+1.0
+],
+"route": -1
+},
+{
+"name": "Car westbound",
+"kind": "model",
+"model": "SportsCar2",
+"pos": [
+155.0,
+0.0,
+233.0
+],
+"size": [
+2.0,
+1.6,
+4.5
+],
+"fit": "l",
+"role": "vehicle",
+"col": "bounds",
+"data": [
+155.0,
+233.0,
+-135.0,
+233.0,
+12.133,
+0.667,
+1.0
+],
+"route": -1
+},
+{
+"name": "Pedestrian",
+"kind": "model",
+"model": "Male_Shirt",
+"pos": [
+9.6,
+0.15,
+-20.0
+],
+"size": [
+0.6,
+1.75,
+0.6
+],
+"fit": "h",
+"role": "ped",
+"col": "none",
+"data": [
+9.6,
+-20.0,
+9.6,
+27.0,
+1.555,
+0.508
+],
+"route": -1
+},
+{
+"name": "Pedestrian",
+"kind": "model",
+"model": "Male_Suit",
+"pos": [
+10.2,
+0.15,
+44.0
+],
+"size": [
+0.6,
+1.75,
+0.6
+],
+"fit": "h",
+"role": "ped",
+"col": "none",
+"data": [
+10.2,
+44.0,
+10.2,
+80.0,
+1.293,
+0.625
+],
+"route": -1
+},
+{
+"name": "Pedestrian",
+"kind": "model",
+"model": "Male_LongSleeve",
+"pos": [
+10.0,
+0.15,
+89.0
+],
+"size": [
+0.6,
+1.75,
+0.6
+],
+"fit": "h",
+"role": "ped",
+"col": "none",
+"data": [
+10.0,
+89.0,
+10.0,
+102.0,
+1.587,
+0.508
+],
+"route": -1
+},
+{
+"name": "Pedestrian",
+"kind": "model",
+"model": "Female_Casual",
+"pos": [
+12.4,
+0.15,
+128.0
+],
+"size": [
+0.6,
+1.75,
+0.6
+],
+"fit": "h",
+"role": "ped",
+"col": "none",
+"data": [
+12.4,
+128.0,
+12.4,
+143.0,
+1.33,
+0.374
+],
+"route": -1
+},
+{
+"name": "Pedestrian",
+"kind": "model",
+"model": "Female_Dress",
+"pos": [
+12.3,
+0.15,
+238.0
+],
+"size": [
+0.6,
+1.75,
+0.6
+],
+"fit": "h",
+"role": "ped",
+"col": "none",
+"data": [
+12.3,
+238.0,
+12.3,
+300.0,
+1.315,
+0.953
+],
+"route": -1
+},
+{
+"name": "Pedestrian",
+"kind": "model",
+"model": "Female_TankTop",
+"pos": [
+-11.0,
+0.15,
+-20.0
+],
+"size": [
+0.6,
+1.75,
+0.6
+],
+"fit": "h",
+"role": "ped",
+"col": "none",
+"data": [
+-11.0,
+-20.0,
+-11.0,
+60.0,
+1.619,
+0.918
+],
+"route": -1
+},
+{
+"name": "Pedestrian",
+"kind": "model",
+"model": "Female_Alternative",
+"pos": [
+-11.0,
+0.15,
+80.0
+],
+"size": [
+0.6,
+1.75,
+0.6
+],
+"fit": "h",
+"role": "ped",
+"col": "none",
+"data": [
+-11.0,
+80.0,
+-11.0,
+140.0,
+1.49,
+0.489
+],
+"route": -1
+},
+{
+"name": "Pedestrian",
+"kind": "model",
+"model": "Male_Shirt",
+"pos": [
+-12.0,
+0.15,
+160.0
+],
+"size": [
+0.6,
+1.75,
+0.6
+],
+"fit": "h",
+"role": "ped",
+"col": "none",
+"data": [
+-12.0,
+160.0,
+-12.0,
+220.0,
+1.295,
+0.363
+],
+"route": -1
+},
+{
+"name": "Pedestrian",
+"kind": "model",
+"model": "Male_Suit",
+"pos": [
+-11.0,
+0.15,
+240.0
+],
+"size": [
+0.6,
+1.75,
+0.6
+],
+"fit": "h",
+"role": "ped",
+"col": "none",
+"data": [
+-11.0,
+240.0,
+-11.0,
+300.0,
+1.644,
+0.807
+],
+"route": -1
+},
+{
+"name": "Pedestrian",
+"kind": "model",
+"model": "Male_LongSleeve",
+"pos": [
+-12.6,
+0.15,
+20.0
+],
+"size": [
+0.6,
+1.75,
+0.6
+],
+"fit": "h",
+"role": "ped",
+"col": "none",
+"data": [
+-12.6,
+20.0,
+-12.6,
+64.0,
+1.346,
+0.241
+],
+"route": -1
+},
+{
+"name": "Alatau",
+"kind": "empty",
+"pos": [
+0.0,
+0.0,
+900.0
+],
+"role": "mountains",
+"data": [
+1400.0,
+420.0,
+260.0
+],
+"route": -1
+},
+{
+"name": "Kok-Tobe hill",
+"kind": "cyl",
+"pos": [
+-260.0,
+20.0,
+620.0
+],
+"size": [
+220.0,
+40.0,
+160.0
+],
+"mat": "grass",
+"col": "none",
+"route": -1
+},
+{
+"name": "Kok-Tobe tower",
+"kind": "cyl",
+"pos": [
+-260.0,
+120.0,
+620.0
+],
+"size": [
+5.0,
+200.0,
+5.0
+],
+"mat": "tower",
+"col": "none",
+"route": -1
+},
+{
+"name": "Tower ring",
+"kind": "cyl",
+"pos": [
+-260.0,
+90.0,
+620.0
+],
+"size": [
+14.0,
+2.0,
+14.0
+],
+"mat": "tower",
+"col": "none",
+"route": -1
+},
+{
+"name": "Tower ring",
+"kind": "cyl",
+"pos": [
+-260.0,
+150.0,
+620.0
+],
+"size": [
+14.0,
+2.0,
+14.0
+],
+"mat": "tower",
+"col": "none",
+"route": -1
+},
+{
+"name": "Tower ring",
+"kind": "cyl",
+"pos": [
+-260.0,
+205.0,
+620.0
+],
+"size": [
+14.0,
+2.0,
+14.0
+],
+"mat": "tower",
+"col": "none",
+"route": -1
+}
+]
+}
